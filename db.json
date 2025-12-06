@@ -1,0 +1,5968 @@
+{
+  "drugs": [
+    {
+      "id": "8",
+      "drug_company": "Portal Pharmaceutical",
+      "drug_name": "Clophed",
+      "fda_ndc_code": "49963-630"
+    },
+    {
+      "id": "11",
+      "drug_company": "Monarch Pharmaceuticals, Inc.",
+      "drug_name": "CORTISPORIN",
+      "fda_ndc_code": "61570-035"
+    },
+    {
+      "id": "12",
+      "drug_company": "Neutrogena Corporation",
+      "drug_name": "Neutrogena Age Shield Face",
+      "fda_ndc_code": "10812-353"
+    },
+    {
+      "id": "13",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "MELALEUCA QUINQUENERVIA POLLEN",
+      "fda_ndc_code": "2000"
+    },
+    {
+      "id": "14",
+      "drug_company": "Neutrogena Corporation",
+      "drug_name": "Neutrogena Clear Pore Acne Treatment",
+      "fda_ndc_code": "10812-068"
+    },
+    {
+      "id": "15",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Red Mulberry",
+      "fda_ndc_code": "36987-2808"
+    },
+    {
+      "id": "17",
+      "drug_company": "Every man jack",
+      "drug_name": "Antiperspirant Sandalwood",
+      "fda_ndc_code": "2025"
+    },
+    {
+      "id": "19",
+      "drug_company": "Pharmacia and Upjohn Company",
+      "drug_name": "Depo-Medrol",
+      "fda_ndc_code": "0009-3073"
+    },
+    {
+      "id": "20",
+      "drug_company": "AMOREPACIFIC",
+      "drug_name": "MAMONDE PACT BLOOMING 21",
+      "fda_ndc_code": "43419-803"
+    },
+    {
+      "id": "21",
+      "drug_company": "Dynarex Corporation",
+      "drug_name": "Alcohol",
+      "fda_ndc_code": "67777-304"
+    },
+    {
+      "id": "22",
+      "drug_company": "Purdue Pharma LP",
+      "drug_name": "OxyContin",
+      "fda_ndc_code": "59011-440"
+    },
+    {
+      "id": "23",
+      "drug_company": "ANIP Acquisition Company",
+      "drug_name": "Opium tincture deodorized",
+      "fda_ndc_code": "62559-153"
+    },
+    {
+      "id": "24",
+      "drug_company": "Cover FX Skin Care, Inc.",
+      "drug_name": "Cover Fx BB Gel Mattifying Anti-Blemish P Light-Med",
+      "fda_ndc_code": "68327-025"
+    },
+    {
+      "id": "25",
+      "drug_company": "LaCorium Health International Pty Ltd",
+      "drug_name": "Flexitol Naturals Eczema and Psoriasis",
+      "fda_ndc_code": "43251-2231"
+    },
+    {
+      "id": "26",
+      "drug_company": "Dermarite Industries LLC",
+      "drug_name": "Renew Dimethicone Skin Protectant",
+      "fda_ndc_code": "61924-410"
+    },
+    {
+      "id": "27",
+      "drug_company": "Greenstone LLC",
+      "drug_name": "azithromycin",
+      "fda_ndc_code": "59762-3130"
+    },
+    {
+      "id": "28",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Treatment Set TS330359",
+      "fda_ndc_code": "49288-0697"
+    },
+    {
+      "id": "29",
+      "drug_company": "USPharmaCo",
+      "drug_name": "Cereus",
+      "fda_ndc_code": "49693-2001"
+    },
+    {
+      "id": "30",
+      "drug_company": "RECEPTOPHARM INC",
+      "drug_name": "NYLOXIN",
+      "fda_ndc_code": "47219-204"
+    },
+    {
+      "id": "31",
+      "drug_company": "Fresenius Kabi USA, LLC",
+      "drug_name": "Levothyroxine Sodium",
+      "fda_ndc_code": "63323-648"
+    },
+    {
+      "id": "32",
+      "drug_company": "McKesson",
+      "drug_name": "Sunmark Muscle Rub",
+      "fda_ndc_code": "49348-426"
+    },
+    {
+      "id": "33",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Neurospora intermedia",
+      "fda_ndc_code": "36987-2015"
+    },
+    {
+      "id": "34",
+      "drug_company": "TEVA Pharmaceuticals USA Inc",
+      "drug_name": "OXYBUTYNIN CHLORIDE",
+      "fda_ndc_code": "0093-5208"
+    },
+    {
+      "id": "35",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Allscale",
+      "fda_ndc_code": "36987-3138"
+    },
+    {
+      "id": "36",
+      "drug_company": "Chattem, Inc.",
+      "drug_name": "Cortizone 10",
+      "fda_ndc_code": "41167-0339"
+    },
+    {
+      "id": "37",
+      "drug_company": "Dharma Research, inc.",
+      "drug_name": "Ionite APF",
+      "fda_ndc_code": "53045-251"
+    },
+    {
+      "id": "38",
+      "drug_company": "Ventura Corporation LTD",
+      "drug_name": "LBEL Couleur luxe rouge irresistible maximum hydration SPF 17",
+      "fda_ndc_code": "13537-102"
+    },
+    {
+      "id": "39",
+      "drug_company": "MSD Consumer Care, Inc.",
+      "drug_name": "Bain de Soleil",
+      "fda_ndc_code": "11523-7374"
+    },
+    {
+      "id": "40",
+      "drug_company": "Lake Erie Medical DBA Quality Care Products LLC",
+      "drug_name": "Amitriptyline Hydrochloride",
+      "fda_ndc_code": "35356-759"
+    },
+    {
+      "id": "41",
+      "drug_company": "King Bio Inc.",
+      "drug_name": "Insecurity",
+      "fda_ndc_code": "57955-2561"
+    },
+    {
+      "id": "42",
+      "drug_company": "Synergy Formulas, Inc.",
+      "drug_name": "Lymesode",
+      "fda_ndc_code": "43772-0021"
+    },
+    {
+      "id": "43",
+      "drug_company": "Albert Max, Inc.",
+      "drug_name": "Max Revive",
+      "fda_ndc_code": "68233-902"
+    },
+    {
+      "id": "44",
+      "drug_company": "Carilion Materials Management",
+      "drug_name": "Fenofibrate",
+      "fda_ndc_code": "68151-4717"
+    },
+    {
+      "id": "45",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Gabapentin",
+      "fda_ndc_code": "0615-1376"
+    },
+    {
+      "id": "46",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Metaproterenol Sulfate",
+      "fda_ndc_code": "63629-1866"
+    },
+    {
+      "id": "47",
+      "drug_company": "Professional Disposables International, Inc.",
+      "drug_name": "Nice and Clean Antibacterial",
+      "fda_ndc_code": "10819-7006"
+    },
+    {
+      "id": "48",
+      "drug_company": "Cardinal Health",
+      "drug_name": "PredniSONE",
+      "fda_ndc_code": "55154-4949"
+    },
+    {
+      "id": "49",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Lemon Glycerin",
+      "fda_ndc_code": "63517-160"
+    },
+    {
+      "id": "50",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Bio Wild Rose",
+      "fda_ndc_code": "57520-0846"
+    },
+    {
+      "id": "51",
+      "drug_company": "AMOREPACIFIC",
+      "drug_name": "LANEIGE MYSTIC VEIL FOUNDATION",
+      "fda_ndc_code": "43419-745"
+    },
+    {
+      "id": "52",
+      "drug_company": "State of Florida DOH Central Pharmacy",
+      "drug_name": "Propranolol Hydrochloride",
+      "fda_ndc_code": "53808-0551"
+    },
+    {
+      "id": "53",
+      "drug_company": "Wakefern Food Corporation",
+      "drug_name": "ShopRite Triple Antibiotic",
+      "fda_ndc_code": "41190-067"
+    },
+    {
+      "id": "54",
+      "drug_company": "Hospira, Inc.",
+      "drug_name": "Sodium Bicarbonate",
+      "fda_ndc_code": "0409-4900"
+    },
+    {
+      "id": "55",
+      "drug_company": "Topco Associates LLC",
+      "drug_name": "Topcare Aspirin",
+      "fda_ndc_code": "36800-467"
+    },
+    {
+      "id": "56",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Clindamycin Phosphate",
+      "fda_ndc_code": "54868-5307"
+    },
+    {
+      "id": "57",
+      "drug_company": "CHANEL PARFUMS BEAUTE",
+      "drug_name": "PERFECTION LUMIERE VELVET",
+      "fda_ndc_code": "68745-2030"
+    },
+    {
+      "id": "58",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Carvedilol",
+      "fda_ndc_code": "55154-3678"
+    },
+    {
+      "id": "59",
+      "drug_company": "WOONSOCKET PRESCRIPTION CENTER,INCORPORATED",
+      "drug_name": "Multi-Symptom Cold Relief",
+      "fda_ndc_code": "59779-530"
+    },
+    {
+      "id": "60",
+      "drug_company": "Preferred Pharmaceuticals, Inc",
+      "drug_name": "Sertraline Hydrochloride",
+      "fda_ndc_code": "68788-9693"
+    },
+    {
+      "id": "61",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Lorazepam",
+      "fda_ndc_code": "68084-088"
+    },
+    {
+      "id": "62",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "PHOMA EXIGUA VAR EXIGUA",
+      "fda_ndc_code": "0268-0931"
+    },
+    {
+      "id": "63",
+      "drug_company": "AB7 Industries",
+      "drug_name": "soCALM Pain Relieving",
+      "fda_ndc_code": "52815-123"
+    },
+    {
+      "id": "64",
+      "drug_company": "Unifirst First Aid Corporation",
+      "drug_name": "Hydrocortisone",
+      "fda_ndc_code": "47682-933"
+    },
+    {
+      "id": "65",
+      "drug_company": "CarWin Pharmaceutical Associates, LLC",
+      "drug_name": "Quflora Pediatric",
+      "fda_ndc_code": "15370-103"
+    },
+    {
+      "id": "66",
+      "drug_company": "Chain Drug Marketing Association",
+      "drug_name": "Quality Choice",
+      "fda_ndc_code": "63868-156"
+    },
+    {
+      "id": "67",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "MEGACE ES",
+      "fda_ndc_code": "54868-5572"
+    },
+    {
+      "id": "68",
+      "drug_company": "Meijer Distribution Inc",
+      "drug_name": "citroma",
+      "fda_ndc_code": "41250-693"
+    },
+    {
+      "id": "69",
+      "drug_company": "Kinray",
+      "drug_name": "Preferred Plus Allergy Relief",
+      "fda_ndc_code": "61715-118"
+    },
+    {
+      "id": "70",
+      "drug_company": "DAVA Pharmaceuticals Inc",
+      "drug_name": "Cefdinir",
+      "fda_ndc_code": "67253-012"
+    },
+    {
+      "id": "71",
+      "drug_company": "Yein Trading & Global Co., Ltd",
+      "drug_name": "Chidangwon 300",
+      "fda_ndc_code": "53144-4001"
+    },
+    {
+      "id": "72",
+      "drug_company": "DZA Brands LLC",
+      "drug_name": "healthy accents sleep aid",
+      "fda_ndc_code": "55316-441"
+    },
+    {
+      "id": "73",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Amoxicillin",
+      "fda_ndc_code": "54868-3105"
+    },
+    {
+      "id": "74",
+      "drug_company": "B&R Products Inc",
+      "drug_name": "LEudine Anti-dandruff",
+      "fda_ndc_code": "76482-013"
+    },
+    {
+      "id": "75",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Sulfamethoxazole and Trimethoprim",
+      "fda_ndc_code": "24236-577"
+    },
+    {
+      "id": "76",
+      "drug_company": "Uriel Pharmacy Inc.",
+      "drug_name": "Berberis Urtica",
+      "fda_ndc_code": "48951-2057"
+    },
+    {
+      "id": "77",
+      "drug_company": "Stratus Pharmaceuticals",
+      "drug_name": "Vacuant Plus",
+      "fda_ndc_code": "58980-402"
+    },
+    {
+      "id": "78",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Treatment Set TS329240",
+      "fda_ndc_code": "49288-0763"
+    },
+    {
+      "id": "79",
+      "drug_company": "Pharmacia and Upjohn Company",
+      "drug_name": "CORTEF",
+      "fda_ndc_code": "0009-0031"
+    },
+    {
+      "id": "80",
+      "drug_company": "Lake Erie Medical DBA Quality Care Products LLC",
+      "drug_name": "Clonidine",
+      "fda_ndc_code": "35356-806"
+    },
+    {
+      "id": "81",
+      "drug_company": "Qualitest Pharmaceuticals",
+      "drug_name": "Lisinopril",
+      "fda_ndc_code": "0603-4211"
+    },
+    {
+      "id": "82",
+      "drug_company": "Cadila Pharmaceuticals Limited",
+      "drug_name": "OFLOXACIN",
+      "fda_ndc_code": "65691-0104"
+    },
+    {
+      "id": "83",
+      "drug_company": "Sun Pharmaceutical Industries Limited",
+      "drug_name": "Rivastigmine Tartrate",
+      "fda_ndc_code": "62756-145"
+    },
+    {
+      "id": "84",
+      "drug_company": "H E B",
+      "drug_name": "Allergy Relief",
+      "fda_ndc_code": "37808-092"
+    },
+    {
+      "id": "85",
+      "drug_company": "GlaxoSmithKline Consumer Heathcare LP",
+      "drug_name": "TUMS",
+      "fda_ndc_code": "0135-0245"
+    },
+    {
+      "id": "86",
+      "drug_company": "Ventura International LTD.",
+      "drug_name": "LBEL EFFET PARFAIT",
+      "fda_ndc_code": "14783-010"
+    },
+    {
+      "id": "87",
+      "drug_company": "Hospira, Inc",
+      "drug_name": "Piperacillin and Tazobactam",
+      "fda_ndc_code": "0409-3383"
+    },
+    {
+      "id": "88",
+      "drug_company": "Upsher-Smith Laboratories, Inc.",
+      "drug_name": "Benztropine Mesylate",
+      "fda_ndc_code": "0832-1080"
+    },
+    {
+      "id": "89",
+      "drug_company": "Gambro Renal Products",
+      "drug_name": "PrismaSol",
+      "fda_ndc_code": "24571-105"
+    },
+    {
+      "id": "90",
+      "drug_company": "WALGREENS Co",
+      "drug_name": "Walgreens Corn Remover",
+      "fda_ndc_code": "0363-3063"
+    },
+    {
+      "id": "91",
+      "drug_company": "STAT Rx USA LLC",
+      "drug_name": "Oxycodone Hydrochloride and Acetaminophen",
+      "fda_ndc_code": "42549-618"
+    },
+    {
+      "id": "92",
+      "drug_company": "SHISEIDO AMERICAS CORPORATION",
+      "drug_name": "CLE DE PEAU BEAUTE REFRESHING PROTECTIVE I",
+      "fda_ndc_code": "58411-143"
+    },
+    {
+      "id": "93",
+      "drug_company": "DIRECT RX",
+      "drug_name": "METRONIDAZOLE",
+      "fda_ndc_code": "61919-152"
+    },
+    {
+      "id": "94",
+      "drug_company": "Ventura Corporation (San Juan, P.R)",
+      "drug_name": "ESIKA",
+      "fda_ndc_code": "13537-343"
+    },
+    {
+      "id": "95",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "SQUASH",
+      "fda_ndc_code": "0268-6219"
+    },
+    {
+      "id": "96",
+      "drug_company": "Watson Laboratories, Inc.",
+      "drug_name": "Morphine Sulfate",
+      "fda_ndc_code": "0591-3741"
+    },
+    {
+      "id": "97",
+      "drug_company": "Ren Ltd.",
+      "drug_name": "ClearCalm 3 Anti-Acne Starter",
+      "fda_ndc_code": "51417-3341"
+    },
+    {
+      "id": "98",
+      "drug_company": "Pfizer Laboratories Div Pfizer Inc",
+      "drug_name": "Doxorubicin Hydrochloride",
+      "fda_ndc_code": "0069-3031"
+    },
+    {
+      "id": "99",
+      "drug_company": "Carilion Materials Management",
+      "drug_name": "Orphenadrine Citrate",
+      "fda_ndc_code": "68151-1463"
+    },
+    {
+      "id": "100",
+      "drug_company": "Wal-Mart Stores, Inc.",
+      "drug_name": "Diphenhydramine HCl and Zinc Acetate",
+      "fda_ndc_code": "49035-015"
+    },
+    {
+      "id": "101",
+      "drug_company": "bryant ranch prepack",
+      "drug_name": "Naproxen Sodium",
+      "fda_ndc_code": "63629-1260"
+    },
+    {
+      "id": "102",
+      "drug_company": "Your Military Exchanges",
+      "drug_name": "Dandruff",
+      "fda_ndc_code": "55301-311"
+    },
+    {
+      "id": "103",
+      "drug_company": "Wal-Mart Stores Inc",
+      "drug_name": "Extra Strength Acetaminophen",
+      "fda_ndc_code": "49035-175"
+    },
+    {
+      "id": "104",
+      "drug_company": "Bioelements, Inc.",
+      "drug_name": "Breakout Control",
+      "fda_ndc_code": "49825-124"
+    },
+    {
+      "id": "105",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "ASPERGILLUS FUMIGATUS",
+      "fda_ndc_code": "0268-0823"
+    },
+    {
+      "id": "106",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "ADVATE",
+      "fda_ndc_code": "0944-2965"
+    },
+    {
+      "id": "107",
+      "drug_company": "Wal-Mart Stores Inc.",
+      "drug_name": "Equate One Step Corn Remover Pad",
+      "fda_ndc_code": "49035-152"
+    },
+    {
+      "id": "108",
+      "drug_company": "AvKARE, Inc.",
+      "drug_name": "Buspirone Hydrochloride",
+      "fda_ndc_code": "42291-177"
+    },
+    {
+      "id": "109",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Glipizide",
+      "fda_ndc_code": "49349-228"
+    },
+    {
+      "id": "110",
+      "drug_company": "TROY MANUFACTURING, INC",
+      "drug_name": "Stopain Cold Professional Strength Pain Relieving",
+      "fda_ndc_code": "63936-8750"
+    },
+    {
+      "id": "111",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Benazepril Hydrochloride",
+      "fda_ndc_code": "54868-5079"
+    },
+    {
+      "id": "112",
+      "drug_company": "Teva Parenteral Medicines, Inc",
+      "drug_name": "Medroxyprogesterone Acetate",
+      "fda_ndc_code": "0703-6801"
+    },
+    {
+      "id": "113",
+      "drug_company": "WOCKHARDT LIMITED",
+      "drug_name": "KETOROLAC TROMETHAMINE",
+      "fda_ndc_code": "55648-757"
+    },
+    {
+      "id": "114",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Famciclovir",
+      "fda_ndc_code": "0378-4492"
+    },
+    {
+      "id": "115",
+      "drug_company": "Parfums Christian Dior",
+      "drug_name": "Capture Totale Radiance Restoring Serum Foundation SPF 15 033",
+      "fda_ndc_code": "61957-1433"
+    },
+    {
+      "id": "116",
+      "drug_company": "BJWC",
+      "drug_name": "berkley and jensen acetaminophen",
+      "fda_ndc_code": "68391-544"
+    },
+    {
+      "id": "117",
+      "drug_company": "National Distribution Network (Smart Choice)",
+      "drug_name": "Day Time Cold and Flu",
+      "fda_ndc_code": "53441-311"
+    },
+    {
+      "id": "118",
+      "drug_company": "King Bio Inc.",
+      "drug_name": "Cough Relief",
+      "fda_ndc_code": "57955-6166"
+    },
+    {
+      "id": "119",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "EXTRANEAL",
+      "fda_ndc_code": "0941-0679"
+    },
+    {
+      "id": "120",
+      "drug_company": "NATURE REPUBLIC CO., LTD.",
+      "drug_name": "CELL BOOSTING BB",
+      "fda_ndc_code": "51346-258"
+    },
+    {
+      "id": "121",
+      "drug_company": "Reckitt Benckiser LLC",
+      "drug_name": "LYSOL Healthy Touch",
+      "fda_ndc_code": "63824-348"
+    },
+    {
+      "id": "122",
+      "drug_company": "King Import Warehouse",
+      "drug_name": "Instant Hand Sanitizer Original With Aloe Vera And Vitamin E",
+      "fda_ndc_code": "76088-301"
+    },
+    {
+      "id": "123",
+      "drug_company": "AbbVie Inc.",
+      "drug_name": "Humira",
+      "fda_ndc_code": "0074-9374"
+    },
+    {
+      "id": "124",
+      "drug_company": "Energique, Inc.",
+      "drug_name": "Pancreapar",
+      "fda_ndc_code": "44911-0075"
+    },
+    {
+      "id": "125",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Candesartan cilexetil",
+      "fda_ndc_code": "0781-5939"
+    },
+    {
+      "id": "126",
+      "drug_company": "Vi-Jon",
+      "drug_name": "oil",
+      "fda_ndc_code": "0869-0831"
+    },
+    {
+      "id": "127",
+      "drug_company": "Henry Schein Inc",
+      "drug_name": "povidine iodine",
+      "fda_ndc_code": "0404-5638"
+    },
+    {
+      "id": "128",
+      "drug_company": "Golden State Medical Supply, Inc.",
+      "drug_name": "clopidogrel bisulfate",
+      "fda_ndc_code": "60429-301"
+    },
+    {
+      "id": "129",
+      "drug_company": "Kroger Company",
+      "drug_name": "Nicotine polacrilex",
+      "fda_ndc_code": "30142-911"
+    },
+    {
+      "id": "130",
+      "drug_company": "Cephalon, Inc.",
+      "drug_name": "GRANIX",
+      "fda_ndc_code": "63459-912"
+    },
+    {
+      "id": "131",
+      "drug_company": "Alternative Pharmacy",
+      "drug_name": "Stay Well",
+      "fda_ndc_code": "49304-0011"
+    },
+    {
+      "id": "132",
+      "drug_company": "McKesson",
+      "drug_name": "Sunmark Hemorrhoidal",
+      "fda_ndc_code": "49348-345"
+    },
+    {
+      "id": "133",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Lorazepam",
+      "fda_ndc_code": "55289-402"
+    },
+    {
+      "id": "134",
+      "drug_company": "MAJOR PHARMACEUTICALS INC",
+      "drug_name": "MUCUS RELIEF",
+      "fda_ndc_code": "0904-6232"
+    },
+    {
+      "id": "135",
+      "drug_company": "Ipsen Biopharmaceuticals, Inc.",
+      "drug_name": "Somatuline Depot",
+      "fda_ndc_code": "15054-0060"
+    },
+    {
+      "id": "136",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Diovan",
+      "fda_ndc_code": "49349-569"
+    },
+    {
+      "id": "137",
+      "drug_company": "Kroger Company",
+      "drug_name": "antacid",
+      "fda_ndc_code": "30142-588"
+    },
+    {
+      "id": "138",
+      "drug_company": "NANTONG STRIP MEDICAL SUPPLY CO.,LTD.",
+      "drug_name": "Alcohol Prep Pad",
+      "fda_ndc_code": "35617-394"
+    },
+    {
+      "id": "139",
+      "drug_company": "McKesson",
+      "drug_name": "health mart loratadine",
+      "fda_ndc_code": "62011-0248"
+    },
+    {
+      "id": "140",
+      "drug_company": "Select Brand",
+      "drug_name": "Milk of Magnesia Original",
+      "fda_ndc_code": "15127-833"
+    },
+    {
+      "id": "141",
+      "drug_company": "Amerisource Bergen",
+      "drug_name": "CMC Lubricant Eye Drops",
+      "fda_ndc_code": "46122-200"
+    },
+    {
+      "id": "142",
+      "drug_company": "L Perrigo Company",
+      "drug_name": "good sense milk of magnesia",
+      "fda_ndc_code": "0113-0332"
+    },
+    {
+      "id": "143",
+      "drug_company": "Rite Aid",
+      "drug_name": "Anticavity Fluoride Rinse",
+      "fda_ndc_code": "11822-0004"
+    },
+    {
+      "id": "144",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "Pain Reliever Plus",
+      "fda_ndc_code": "58118-5135"
+    },
+    {
+      "id": "145",
+      "drug_company": "Boots Retail USA Inc",
+      "drug_name": "No7 Stay Perfect Foundation Sunscreen SPF 15 Suede",
+      "fda_ndc_code": "68472-090"
+    },
+    {
+      "id": "146",
+      "drug_company": "Covis Pharmaceuticals Inc.",
+      "drug_name": "Uroxatral",
+      "fda_ndc_code": "24987-200"
+    },
+    {
+      "id": "147",
+      "drug_company": "Speer Laboratories, LLC",
+      "drug_name": "Control Remedy No. 17",
+      "fda_ndc_code": "55926-0017"
+    },
+    {
+      "id": "148",
+      "drug_company": "CVS PHARMACY",
+      "drug_name": "ANTI-AGING HAND SANITIZER",
+      "fda_ndc_code": "59779-251"
+    },
+    {
+      "id": "149",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "Phenytoin Sodium",
+      "fda_ndc_code": "51672-4111"
+    },
+    {
+      "id": "150",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Cladosporium cladosporioides",
+      "fda_ndc_code": "36987-1944"
+    },
+    {
+      "id": "151",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Longleaf Pine",
+      "fda_ndc_code": "36987-2952"
+    },
+    {
+      "id": "152",
+      "drug_company": "Hope Pharmaceuticals",
+      "drug_name": "Sodium Nitrite",
+      "fda_ndc_code": "60267-311"
+    },
+    {
+      "id": "153",
+      "drug_company": "Apotex Corp",
+      "drug_name": "Lamotrigine",
+      "fda_ndc_code": "60505-2665"
+    },
+    {
+      "id": "154",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Liquid Detox",
+      "fda_ndc_code": "57520-0191"
+    },
+    {
+      "id": "155",
+      "drug_company": "L Perrigo Company",
+      "drug_name": "Good Sense Night Time",
+      "fda_ndc_code": "0113-0908"
+    },
+    {
+      "id": "156",
+      "drug_company": "Conopco Inc. d/b/a Unilever",
+      "drug_name": "Degree Clinical Protection Clean",
+      "fda_ndc_code": "64942-1014"
+    },
+    {
+      "id": "157",
+      "drug_company": "McKesson",
+      "drug_name": "health mart fexofenadine hydrochloride",
+      "fda_ndc_code": "62011-0067"
+    },
+    {
+      "id": "158",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Atenolol",
+      "fda_ndc_code": "63629-1740"
+    },
+    {
+      "id": "159",
+      "drug_company": "The Kroger Co.",
+      "drug_name": "Antacid",
+      "fda_ndc_code": "30142-076"
+    },
+    {
+      "id": "160",
+      "drug_company": "Major",
+      "drug_name": "TRIPLE ANTIBIOTIC",
+      "fda_ndc_code": "0904-0734"
+    },
+    {
+      "id": "161",
+      "drug_company": "Hospira, Inc.",
+      "drug_name": "Ketorolac Tromethamine",
+      "fda_ndc_code": "0409-2287"
+    },
+    {
+      "id": "162",
+      "drug_company": "Supervalu Inc",
+      "drug_name": "Equaline Allergy relief",
+      "fda_ndc_code": "41163-311"
+    },
+    {
+      "id": "163",
+      "drug_company": "Cadence Pharmaceuticals, Inc.",
+      "drug_name": "Ofirmev",
+      "fda_ndc_code": "43825-102"
+    },
+    {
+      "id": "164",
+      "drug_company": "Pack Pharmaceuticals, LLC",
+      "drug_name": "Trihexyphenidyl Hydrochloride",
+      "fda_ndc_code": "16571-161"
+    },
+    {
+      "id": "165",
+      "drug_company": "Depomed, Inc.",
+      "drug_name": "Gralise",
+      "fda_ndc_code": "13913-004"
+    },
+    {
+      "id": "166",
+      "drug_company": "Kmart Corporation",
+      "drug_name": "smart sense cool heat",
+      "fda_ndc_code": "49738-692"
+    },
+    {
+      "id": "167",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Natural Fiber Powder",
+      "fda_ndc_code": "54868-3026"
+    },
+    {
+      "id": "168",
+      "drug_company": "Performance Health LLC",
+      "drug_name": "BIOFREEZE COLORLESS",
+      "fda_ndc_code": "59316-103"
+    },
+    {
+      "id": "169",
+      "drug_company": "Mylan Institutional LLC",
+      "drug_name": "Thiamine Hydrochloride",
+      "fda_ndc_code": "67457-196"
+    },
+    {
+      "id": "170",
+      "drug_company": "LIVE BETTER (The Great Atlantic & Pacific Tea Company)",
+      "drug_name": "Gas Relief",
+      "fda_ndc_code": "53187-242"
+    },
+    {
+      "id": "171",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Levofloxacin",
+      "fda_ndc_code": "52125-704"
+    },
+    {
+      "id": "172",
+      "drug_company": "Midlothian Laboratories",
+      "drug_name": "Doxycycline Hyclate",
+      "fda_ndc_code": "68308-775"
+    },
+    {
+      "id": "173",
+      "drug_company": "Mikart, Inc.",
+      "drug_name": "hydrocodone bitartrate and acetaminophen",
+      "fda_ndc_code": "46672-036"
+    },
+    {
+      "id": "174",
+      "drug_company": "Good Neighbor Pharmacy",
+      "drug_name": "Loratadine",
+      "fda_ndc_code": "24385-540"
+    },
+    {
+      "id": "175",
+      "drug_company": "Genentech, Inc.",
+      "drug_name": "Xeloda",
+      "fda_ndc_code": "0004-1101"
+    },
+    {
+      "id": "176",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Baclofen",
+      "fda_ndc_code": "68084-038"
+    },
+    {
+      "id": "177",
+      "drug_company": "ARIAD Pharmaceuticals, Inc.",
+      "drug_name": "Iclusig",
+      "fda_ndc_code": "76189-535"
+    },
+    {
+      "id": "178",
+      "drug_company": "King Bio Inc.",
+      "drug_name": "Candida High Potency 9",
+      "fda_ndc_code": "57955-8020"
+    },
+    {
+      "id": "179",
+      "drug_company": "Dr. Reddy's Laboratories Limited",
+      "drug_name": "Omeprazole",
+      "fda_ndc_code": "55111-159"
+    },
+    {
+      "id": "180",
+      "drug_company": "Merck Sharp & Dohme Corp.",
+      "drug_name": "NITRO-DUR",
+      "fda_ndc_code": "0085-3305"
+    },
+    {
+      "id": "181",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Horse Hair",
+      "fda_ndc_code": "49288-0256"
+    },
+    {
+      "id": "182",
+      "drug_company": "APP Pharmaceuticals, LLC",
+      "drug_name": "Piperacillin and Tazobactam",
+      "fda_ndc_code": "63323-300"
+    },
+    {
+      "id": "183",
+      "drug_company": "CCA Industries, Inc.",
+      "drug_name": "SOLAR SENSE ZANY ZINC SPF 50 - GREEN",
+      "fda_ndc_code": "61543-7783"
+    },
+    {
+      "id": "184",
+      "drug_company": "H and P Industries, Inc. dba Triad Group",
+      "drug_name": "Triadine",
+      "fda_ndc_code": "50730-8308"
+    },
+    {
+      "id": "185",
+      "drug_company": "Native Remedies, LLC",
+      "drug_name": "BrightSpark",
+      "fda_ndc_code": "68703-039"
+    },
+    {
+      "id": "186",
+      "drug_company": "McKesson Packaging Services a business unit of McKesson Corporation",
+      "drug_name": "Losartan Potassium and Hydrochlorothiazide",
+      "fda_ndc_code": "63739-528"
+    },
+    {
+      "id": "187",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Etodolac",
+      "fda_ndc_code": "63629-1377"
+    },
+    {
+      "id": "188",
+      "drug_company": "Healthy Accents (DZA Brands, LLC)",
+      "drug_name": "Ibuprofen",
+      "fda_ndc_code": "55316-198"
+    },
+    {
+      "id": "189",
+      "drug_company": "L Perrigo Company",
+      "drug_name": "Good Sense aspirin",
+      "fda_ndc_code": "0113-0274"
+    },
+    {
+      "id": "190",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "Natural Fiber Therapy Natural Laxative",
+      "fda_ndc_code": "0904-5788"
+    },
+    {
+      "id": "191",
+      "drug_company": "ABCO Laboratories, Inc.",
+      "drug_name": "Oral hCG Activator",
+      "fda_ndc_code": "54118-7196"
+    },
+    {
+      "id": "192",
+      "drug_company": "Unit Dose Services",
+      "drug_name": "Lunesta",
+      "fda_ndc_code": "50436-0193"
+    },
+    {
+      "id": "193",
+      "drug_company": "Deseret Biologicals, Inc.",
+      "drug_name": "Detox",
+      "fda_ndc_code": "43742-0061"
+    },
+    {
+      "id": "194",
+      "drug_company": "Church & Dwight Co., Inc.",
+      "drug_name": "Orajel Instant Pain Relief for Toothache",
+      "fda_ndc_code": "10237-701"
+    },
+    {
+      "id": "195",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "CYCLOPHOSPHAMIDE",
+      "fda_ndc_code": "10019-990"
+    },
+    {
+      "id": "196",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "LIDODERM",
+      "fda_ndc_code": "49999-419"
+    },
+    {
+      "id": "197",
+      "drug_company": "STEWART-JACKSON PHARMACAL, INC",
+      "drug_name": "UTA",
+      "fda_ndc_code": "45985-646"
+    },
+    {
+      "id": "198",
+      "drug_company": "Bayer HealthCare LLC, Consumer Care",
+      "drug_name": "Alka-Seltzer Plus Severe Cold, Mucus and Congestion",
+      "fda_ndc_code": "0280-1159"
+    },
+    {
+      "id": "199",
+      "drug_company": "CVS",
+      "drug_name": "Antacid Liquid Mint",
+      "fda_ndc_code": "59779-011"
+    },
+    {
+      "id": "200",
+      "drug_company": "Solco Healthcare US LLC",
+      "drug_name": "Carvedilol",
+      "fda_ndc_code": "43547-255"
+    },
+    {
+      "id": "201",
+      "drug_company": "Chain Drug Marketing Association Inc.",
+      "drug_name": "Quality Choice Childrens Allergy Relief",
+      "fda_ndc_code": "63868-093"
+    },
+    {
+      "id": "202",
+      "drug_company": "Contract Pharmacy Services-PA",
+      "drug_name": "amlodipine besylate",
+      "fda_ndc_code": "67046-020"
+    },
+    {
+      "id": "203",
+      "drug_company": "Rubbermaid Commercial Products LLC",
+      "drug_name": "TC EnrichedFoam",
+      "fda_ndc_code": "65321-026"
+    },
+    {
+      "id": "204",
+      "drug_company": "Heritage Pharmaceuticals Inc.",
+      "drug_name": "Metronidazole",
+      "fda_ndc_code": "23155-066"
+    },
+    {
+      "id": "205",
+      "drug_company": "The Yeon Co., Ltd.",
+      "drug_name": "THE YEON STYLE Y LONG WEAR PERFECT FIT BB",
+      "fda_ndc_code": "69154-050"
+    },
+    {
+      "id": "206",
+      "drug_company": "Washington Homeopathic Products",
+      "drug_name": "Aloe Socotrina Kit Refill",
+      "fda_ndc_code": "68428-129"
+    },
+    {
+      "id": "207",
+      "drug_company": "Access Business Group LLC",
+      "drug_name": "Peter Island Baby Sunscreen",
+      "fda_ndc_code": "10056-706"
+    },
+    {
+      "id": "208",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Clindamycin hydrochloride",
+      "fda_ndc_code": "54868-5211"
+    },
+    {
+      "id": "209",
+      "drug_company": "Mylan Institutional Inc.",
+      "drug_name": "Levothyroxine Sodium",
+      "fda_ndc_code": "51079-443"
+    },
+    {
+      "id": "210",
+      "drug_company": "Johnson & Johnson Consumer Products Company, Division of Johnson & Johnson Consumer Companies, Inc.",
+      "drug_name": "Bengay Pain Relieving",
+      "fda_ndc_code": "58232-4021"
+    },
+    {
+      "id": "211",
+      "drug_company": "Babor Cosmetics America, Corp",
+      "drug_name": "DR. BABOR DERMA Cellular Detoxifying Vitamin SPF 15",
+      "fda_ndc_code": "44924-117"
+    },
+    {
+      "id": "212",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Cotton Linters",
+      "fda_ndc_code": "36987-2204"
+    },
+    {
+      "id": "213",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "pravastatin sodium",
+      "fda_ndc_code": "43063-444"
+    },
+    {
+      "id": "214",
+      "drug_company": "Vertical Pharmaceuticals Inc.",
+      "drug_name": "ConZip",
+      "fda_ndc_code": "68025-055"
+    },
+    {
+      "id": "215",
+      "drug_company": "General Injectables & Vaccines, Inc",
+      "drug_name": "Dexamethasone Sodium Phosphate",
+      "fda_ndc_code": "52584-516"
+    },
+    {
+      "id": "216",
+      "drug_company": "Pacific Pharma, Inc.",
+      "drug_name": "KETOROLAC TROMETHAMINE",
+      "fda_ndc_code": "60758-773"
+    },
+    {
+      "id": "217",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Clonidine Hydrochloride",
+      "fda_ndc_code": "63629-1328"
+    },
+    {
+      "id": "218",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "OptiClear",
+      "fda_ndc_code": "0904-2992"
+    },
+    {
+      "id": "219",
+      "drug_company": "OMP, Inc.",
+      "drug_name": "CONDITION AND ENHANCE HEALTHY SKIN PROTECTION",
+      "fda_ndc_code": "62032-119"
+    },
+    {
+      "id": "220",
+      "drug_company": "Energique, Inc.",
+      "drug_name": "Thyropar",
+      "fda_ndc_code": "44911-0085"
+    },
+    {
+      "id": "221",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Potassium Chloride",
+      "fda_ndc_code": "55154-2090"
+    },
+    {
+      "id": "222",
+      "drug_company": "Jubilant HollisterStier LLC",
+      "drug_name": "Insects (whole body) cockroach mix",
+      "fda_ndc_code": "65044-6586"
+    },
+    {
+      "id": "223",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Clotrimazole and Betamethasone Dipropionate",
+      "fda_ndc_code": "52125-427"
+    },
+    {
+      "id": "224",
+      "drug_company": "H.J. Harkins Company, Inc.",
+      "drug_name": "Oxycodone Hydrochloride",
+      "fda_ndc_code": "52959-130"
+    },
+    {
+      "id": "225",
+      "drug_company": "Alcon Laboratories, Inc.",
+      "drug_name": "Patanol",
+      "fda_ndc_code": "0065-0271"
+    },
+    {
+      "id": "226",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Lorazepam",
+      "fda_ndc_code": "68084-414"
+    },
+    {
+      "id": "227",
+      "drug_company": "DZA Brands LLC",
+      "drug_name": "Healthy Accents Aspirin",
+      "fda_ndc_code": "55316-416"
+    },
+    {
+      "id": "228",
+      "drug_company": "DIRECT RX",
+      "drug_name": "TRAZODONE HYDROCHLORIDE",
+      "fda_ndc_code": "61919-231"
+    },
+    {
+      "id": "229",
+      "drug_company": "Frontier Medical Equipment, Inc.",
+      "drug_name": "Oxygen, Compressed",
+      "fda_ndc_code": "62035-169"
+    },
+    {
+      "id": "230",
+      "drug_company": "Kay Chemical Co.",
+      "drug_name": "Marquis",
+      "fda_ndc_code": "63146-104"
+    },
+    {
+      "id": "231",
+      "drug_company": "H E B",
+      "drug_name": "Day Time",
+      "fda_ndc_code": "37808-702"
+    },
+    {
+      "id": "232",
+      "drug_company": "Newton Laboratories, Inc.",
+      "drug_name": "Snore Soothe",
+      "fda_ndc_code": "55714-2306"
+    },
+    {
+      "id": "233",
+      "drug_company": "Westwood Manufacturing",
+      "drug_name": "Gabapentin",
+      "fda_ndc_code": "42495-556"
+    },
+    {
+      "id": "234",
+      "drug_company": "Wakefern Food Corporation",
+      "drug_name": "ShopRite Infants Acetaminophen",
+      "fda_ndc_code": "41190-590"
+    },
+    {
+      "id": "235",
+      "drug_company": "Lake Erie Medical DBA Quality Care Products LLC",
+      "drug_name": "Amitiza",
+      "fda_ndc_code": "35356-500"
+    },
+    {
+      "id": "236",
+      "drug_company": "Laboratoires Clarins S.A.",
+      "drug_name": "CLARINS Broad Spectrum SPF 15 Everlasting Foundation Tint 112",
+      "fda_ndc_code": "58668-2221"
+    },
+    {
+      "id": "237",
+      "drug_company": "Sagent Pharmaceuticals",
+      "drug_name": "Oxacillin",
+      "fda_ndc_code": "25021-163"
+    },
+    {
+      "id": "238",
+      "drug_company": "HU-FRIEDY MFG. CO., INC.",
+      "drug_name": "Hand Essentials Skin Repair",
+      "fda_ndc_code": "65626-161"
+    },
+    {
+      "id": "239",
+      "drug_company": "Merck Sharp & Dohme Corp.",
+      "drug_name": "SINEMET",
+      "fda_ndc_code": "0006-3916"
+    },
+    {
+      "id": "240",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Perphenazine",
+      "fda_ndc_code": "24236-880"
+    },
+    {
+      "id": "241",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "CHENOPODIUM AMBROSIOIDES POLLEN",
+      "fda_ndc_code": "0268-1284"
+    },
+    {
+      "id": "242",
+      "drug_company": "STAT RX USA LLC",
+      "drug_name": "PLAVIX",
+      "fda_ndc_code": "16590-288"
+    },
+    {
+      "id": "243",
+      "drug_company": "Nomax Inc.",
+      "drug_name": "Effer-K",
+      "fda_ndc_code": "51801-001"
+    },
+    {
+      "id": "244",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Whole Wheat Grain",
+      "fda_ndc_code": "36987-1585"
+    },
+    {
+      "id": "245",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Metoclopramide",
+      "fda_ndc_code": "52125-050"
+    },
+    {
+      "id": "246",
+      "drug_company": "Solco healthcare U.S., LLC",
+      "drug_name": "Gabapentin",
+      "fda_ndc_code": "43547-332"
+    },
+    {
+      "id": "247",
+      "drug_company": "Golden State Medical Supply, Inc.",
+      "drug_name": "Citalopram",
+      "fda_ndc_code": "60429-174"
+    },
+    {
+      "id": "248",
+      "drug_company": "UCB, Inc.",
+      "drug_name": "Keppra",
+      "fda_ndc_code": "50474-596"
+    },
+    {
+      "id": "249",
+      "drug_company": "Torrent Pharmaceuticals Limited",
+      "drug_name": "Metformin Hydrochloride",
+      "fda_ndc_code": "13668-003"
+    },
+    {
+      "id": "250",
+      "drug_company": "Humex,Inc.",
+      "drug_name": "MediSpa Sunspray (sunblock)",
+      "fda_ndc_code": "76344-2001"
+    },
+    {
+      "id": "251",
+      "drug_company": "Badger Welding Supplies, Inc",
+      "drug_name": "OXYGEN",
+      "fda_ndc_code": "12121-001"
+    },
+    {
+      "id": "252",
+      "drug_company": "Active Release Techniques",
+      "drug_name": "Wound Healing",
+      "fda_ndc_code": "76029-003"
+    },
+    {
+      "id": "253",
+      "drug_company": "PharmWest Inc.",
+      "drug_name": "Cold and Flu Relief",
+      "fda_ndc_code": "50441-0005"
+    },
+    {
+      "id": "254",
+      "drug_company": "Procter & Gamble Manufacturing Company",
+      "drug_name": "Kids Crest Cavity Protection",
+      "fda_ndc_code": "37000-049"
+    },
+    {
+      "id": "255",
+      "drug_company": "Beiersdorf Inc",
+      "drug_name": "Nivea A Kiss of Intense Moisture Healing Medicated Lip Care",
+      "fda_ndc_code": "10356-855"
+    },
+    {
+      "id": "256",
+      "drug_company": "HOMEOLAB USA INC.",
+      "drug_name": "INSOMNIA RELIEF",
+      "fda_ndc_code": "60512-2008"
+    },
+    {
+      "id": "257",
+      "drug_company": "Conopco Inc. d/b/a Unilever",
+      "drug_name": "Suave",
+      "fda_ndc_code": "64942-1148"
+    },
+    {
+      "id": "258",
+      "drug_company": "KANEBO COSMETICS INC.",
+      "drug_name": "SENSAI TRIPLE TOUCH COMPACT TC01",
+      "fda_ndc_code": "64159-7087"
+    },
+    {
+      "id": "259",
+      "drug_company": "Colgate-Palmolive Canada",
+      "drug_name": "Colgate",
+      "fda_ndc_code": "51442-546"
+    },
+    {
+      "id": "260",
+      "drug_company": "Jafra cosmetics International",
+      "drug_name": "hair minimizing antiperspirant deodorant roll-on",
+      "fda_ndc_code": "68828-200"
+    },
+    {
+      "id": "261",
+      "drug_company": "Tarte, Inc",
+      "drug_name": "foundcealer 2-in-1 foundation and concealer Broad Spectrum SPF 15 Sunscreen",
+      "fda_ndc_code": "51060-071"
+    },
+    {
+      "id": "262",
+      "drug_company": "Unifirst First Aid Corporation",
+      "drug_name": "Medique Ban-acid",
+      "fda_ndc_code": "47682-285"
+    },
+    {
+      "id": "263",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "BuPROPion Hydrochloride",
+      "fda_ndc_code": "58118-3541"
+    },
+    {
+      "id": "264",
+      "drug_company": "University of Texas MD Anderson Cancer Center",
+      "drug_name": "Sodium Fluoride",
+      "fda_ndc_code": "60215-412"
+    },
+    {
+      "id": "265",
+      "drug_company": "Teva Pharmaceuticals USA Inc",
+      "drug_name": "Ethosuximide",
+      "fda_ndc_code": "0093-9660"
+    },
+    {
+      "id": "266",
+      "drug_company": "Uriel Pharmacy Inc",
+      "drug_name": "Arnica Nettle Burn and Bite",
+      "fda_ndc_code": "48951-1149"
+    },
+    {
+      "id": "267",
+      "drug_company": "VistaPharm Inc.",
+      "drug_name": "Morphine Sulfate",
+      "fda_ndc_code": "66689-033"
+    },
+    {
+      "id": "268",
+      "drug_company": "NorthStar Rx LLC",
+      "drug_name": "Ciprofloxacin",
+      "fda_ndc_code": "16714-653"
+    },
+    {
+      "id": "269",
+      "drug_company": "Novartis Pharmaceuticals Corporation",
+      "drug_name": "Afinitor",
+      "fda_ndc_code": "0078-0620"
+    },
+    {
+      "id": "270",
+      "drug_company": "McKesson Packaging Services a business unit of McKesson Corporation",
+      "drug_name": "Losartan Potassium and Hydrochlorothiazide",
+      "fda_ndc_code": "63739-529"
+    },
+    {
+      "id": "271",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Clindamycin hydrochloride",
+      "fda_ndc_code": "68084-243"
+    },
+    {
+      "id": "272",
+      "drug_company": "Apotex Corp.",
+      "drug_name": "Zolpidem Tartrate",
+      "fda_ndc_code": "60505-2604"
+    },
+    {
+      "id": "273",
+      "drug_company": "Lake Erie Medical DBA Quality Care Products LLC",
+      "drug_name": "Pramipexole Dihydrochloride",
+      "fda_ndc_code": "35356-997"
+    },
+    {
+      "id": "274",
+      "drug_company": "Unit Dose Services",
+      "drug_name": "Escitalopram",
+      "fda_ndc_code": "50436-0054"
+    },
+    {
+      "id": "275",
+      "drug_company": "Teva Pharmaceuticals USA Inc",
+      "drug_name": "Cephalexin",
+      "fda_ndc_code": "0093-2240"
+    },
+    {
+      "id": "276",
+      "drug_company": "BRONCOLIN, S.A. de C.V.",
+      "drug_name": "BRONCOLIN",
+      "fda_ndc_code": "62583-001"
+    },
+    {
+      "id": "277",
+      "drug_company": "CVS Pharmacy",
+      "drug_name": "CVS Pharmacy Glycerin",
+      "fda_ndc_code": "59779-109"
+    },
+    {
+      "id": "278",
+      "drug_company": "Dolgencorp Inc",
+      "drug_name": "DG Health Ibuprofen",
+      "fda_ndc_code": "55910-897"
+    },
+    {
+      "id": "279",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Glyburide and Metformin",
+      "fda_ndc_code": "54868-5243"
+    },
+    {
+      "id": "280",
+      "drug_company": "Watson Laboratories, Inc.",
+      "drug_name": "Clonidine transdermal system",
+      "fda_ndc_code": "0591-3508"
+    },
+    {
+      "id": "281",
+      "drug_company": "Valeant Pharmaceuticals International",
+      "drug_name": "Librax",
+      "fda_ndc_code": "0187-4100"
+    },
+    {
+      "id": "282",
+      "drug_company": "Rite Aid",
+      "drug_name": "Antifungal Cream",
+      "fda_ndc_code": "11822-0351"
+    },
+    {
+      "id": "283",
+      "drug_company": "The Procter & Gamble Manufacturing Company",
+      "drug_name": "Metamucil",
+      "fda_ndc_code": "37000-587"
+    },
+    {
+      "id": "284",
+      "drug_company": "Meijer Distribution Inc",
+      "drug_name": "cough and sore throat",
+      "fda_ndc_code": "41250-666"
+    },
+    {
+      "id": "285",
+      "drug_company": "Vertical Pharmaceuticals Inc.",
+      "drug_name": "ConZip",
+      "fda_ndc_code": "68025-053"
+    },
+    {
+      "id": "286",
+      "drug_company": "Astellas Pharma US, Inc.",
+      "drug_name": "Prograf",
+      "fda_ndc_code": "0469-0657"
+    },
+    {
+      "id": "287",
+      "drug_company": "UDL Laboratories, Inc.",
+      "drug_name": "Glimepiride",
+      "fda_ndc_code": "51079-425"
+    },
+    {
+      "id": "288",
+      "drug_company": "Western Family Foods Inc",
+      "drug_name": "acid reducer",
+      "fda_ndc_code": "55312-047"
+    },
+    {
+      "id": "289",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "SORGHUM HALEPENSE POLLEN",
+      "fda_ndc_code": "0268-6717"
+    },
+    {
+      "id": "290",
+      "drug_company": "Dermarite Industries LLC",
+      "drug_name": "SAN-E-FOAM",
+      "fda_ndc_code": "61924-107"
+    },
+    {
+      "id": "291",
+      "drug_company": "E. Fougera & Co. a division of Fougera Pharmaceuticals Inc.",
+      "drug_name": "Fluocinolone Acetonide",
+      "fda_ndc_code": "0168-0058"
+    },
+    {
+      "id": "292",
+      "drug_company": "Newton Laboratories, Inc.",
+      "drug_name": "Heavy Metal Detox",
+      "fda_ndc_code": "55714-2320"
+    },
+    {
+      "id": "293",
+      "drug_company": "NSE Products, Inc.",
+      "drug_name": "Nu Skin Nu Colour",
+      "fda_ndc_code": "62839-0808"
+    },
+    {
+      "id": "294",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Leader Clotrimazole Anti-Fungal",
+      "fda_ndc_code": "37205-760"
+    },
+    {
+      "id": "295",
+      "drug_company": "Air Liquide Healthcare America Corporation",
+      "drug_name": "Carbon Dioxide Oxygen Mixture",
+      "fda_ndc_code": "64735-060"
+    },
+    {
+      "id": "296",
+      "drug_company": "Natural Health Supply",
+      "drug_name": "Motion Sickness 1",
+      "fda_ndc_code": "64117-993"
+    },
+    {
+      "id": "297",
+      "drug_company": "State of Florida DOH Central Pharmacy",
+      "drug_name": "Bupropion Hydrochloride",
+      "fda_ndc_code": "53808-0910"
+    },
+    {
+      "id": "298",
+      "drug_company": "Macleods Pharmaceuticals Limited",
+      "drug_name": "Losartan potassium",
+      "fda_ndc_code": "33342-044"
+    },
+    {
+      "id": "299",
+      "drug_company": "Nutri-Dyn Products Ltd. dba Professional Health Products",
+      "drug_name": "Motion Medicine",
+      "fda_ndc_code": "49795-809"
+    },
+    {
+      "id": "300",
+      "drug_company": "The Kroger Co.",
+      "drug_name": "Omeprazole Magnesium",
+      "fda_ndc_code": "30142-012"
+    },
+    {
+      "id": "301",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Metoclopramide",
+      "fda_ndc_code": "0615-7752"
+    },
+    {
+      "id": "302",
+      "drug_company": "Onpoint, Inc",
+      "drug_name": "Antiseptic",
+      "fda_ndc_code": "51143-299"
+    },
+    {
+      "id": "303",
+      "drug_company": "Rebel Distirbutors Corp",
+      "drug_name": "Furosemide",
+      "fda_ndc_code": "21695-491"
+    },
+    {
+      "id": "304",
+      "drug_company": "Western Family Foods Inc",
+      "drug_name": "allergy and cough",
+      "fda_ndc_code": "55312-345"
+    },
+    {
+      "id": "305",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "CLONIDINE HYDROCHLORIDE",
+      "fda_ndc_code": "21695-377"
+    },
+    {
+      "id": "306",
+      "drug_company": "Glenmark Generics Inc., USA",
+      "drug_name": "Fluocinonide",
+      "fda_ndc_code": "68462-505"
+    },
+    {
+      "id": "307",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "PHOMA EXIGUA VAR EXIGUA",
+      "fda_ndc_code": "0268-6543"
+    },
+    {
+      "id": "308",
+      "drug_company": "Akorn, Inc.",
+      "drug_name": "Lidocaine",
+      "fda_ndc_code": "17478-840"
+    },
+    {
+      "id": "309",
+      "drug_company": "Kroger Company",
+      "drug_name": "Acetaminophen PM",
+      "fda_ndc_code": "30142-044"
+    },
+    {
+      "id": "310",
+      "drug_company": "McKesson",
+      "drug_name": "Lice Treatment",
+      "fda_ndc_code": "49348-460"
+    },
+    {
+      "id": "311",
+      "drug_company": "Sun & Skin Care Research, LLC",
+      "drug_name": "NO-AD Dark Tanning SPF 4",
+      "fda_ndc_code": "62802-208"
+    },
+    {
+      "id": "312",
+      "drug_company": "RITE AID CORPORATION",
+      "drug_name": "Rite Aid Sunscreen",
+      "fda_ndc_code": "11822-9011"
+    },
+    {
+      "id": "313",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "Enalapril Maleate and Hydrochlorothiazide",
+      "fda_ndc_code": "51672-4046"
+    },
+    {
+      "id": "314",
+      "drug_company": "Sanum Kehlbeck GmbH & Co. KG",
+      "drug_name": "Pleo San Serra",
+      "fda_ndc_code": "60681-1277"
+    },
+    {
+      "id": "315",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Triazolam",
+      "fda_ndc_code": "55289-787"
+    },
+    {
+      "id": "316",
+      "drug_company": "APHENA PHARMA SOLUTIONS - TENNESSEE, INC.",
+      "drug_name": "Levitra",
+      "fda_ndc_code": "67544-512"
+    },
+    {
+      "id": "317",
+      "drug_company": "GOWOONSESANG COSMETICS CO., LTD.",
+      "drug_name": "Gowoonsesang Brightening Balm",
+      "fda_ndc_code": "51621-014"
+    },
+    {
+      "id": "318",
+      "drug_company": "SUN PHARMACEUTICAL INDUSTRIES LIMITED",
+      "drug_name": "Octreotide Acetate",
+      "fda_ndc_code": "62756-349"
+    },
+    {
+      "id": "319",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Arrythmiaforce",
+      "fda_ndc_code": "57520-0442"
+    },
+    {
+      "id": "320",
+      "drug_company": "STAT RX USA LLC",
+      "drug_name": "SOMA",
+      "fda_ndc_code": "16590-755"
+    },
+    {
+      "id": "321",
+      "drug_company": "CareFusion 213 LLC",
+      "drug_name": "Iodine Sepp",
+      "fda_ndc_code": "54365-161"
+    },
+    {
+      "id": "322",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "Benicar Hct",
+      "fda_ndc_code": "35356-256"
+    },
+    {
+      "id": "323",
+      "drug_company": "ByzMed, LLC",
+      "drug_name": "DrxNoze Nosebleed Relief",
+      "fda_ndc_code": "58092-001"
+    },
+    {
+      "id": "324",
+      "drug_company": "HomeopathyStore.com",
+      "drug_name": "Lab1796 Headache Ease",
+      "fda_ndc_code": "59875-4005"
+    },
+    {
+      "id": "325",
+      "drug_company": "Neutrogena Corporation",
+      "drug_name": "Neutrogena Healthy Skin Brightening Eye Perfector",
+      "fda_ndc_code": "10812-457"
+    },
+    {
+      "id": "326",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Vyvanse",
+      "fda_ndc_code": "54868-5827"
+    },
+    {
+      "id": "327",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Arizona Ash",
+      "fda_ndc_code": "36987-2481"
+    },
+    {
+      "id": "328",
+      "drug_company": "Actavis Pharma, Inc.",
+      "drug_name": "Alora",
+      "fda_ndc_code": "52544-471"
+    },
+    {
+      "id": "329",
+      "drug_company": "Goldline Laboratories, Inc.",
+      "drug_name": "Senna-S",
+      "fda_ndc_code": "0182-1113"
+    },
+    {
+      "id": "330",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Peppermint",
+      "fda_ndc_code": "36987-1729"
+    },
+    {
+      "id": "331",
+      "drug_company": "DZA Brands LLC",
+      "drug_name": "Healthy Accents nighttime",
+      "fda_ndc_code": "55316-977"
+    },
+    {
+      "id": "332",
+      "drug_company": "Walgreen",
+      "drug_name": "Walgreen Anticavity Whitening",
+      "fda_ndc_code": "0363-0634"
+    },
+    {
+      "id": "333",
+      "drug_company": "Jubilant HollisterStier LLC",
+      "drug_name": "Pollens - Weeds and Garden Plants, Sagebrush, Mugwort Artemisia vulgaris",
+      "fda_ndc_code": "65044-2417"
+    },
+    {
+      "id": "334",
+      "drug_company": "Aphena Pharma Solutions - Tennessee, LLC",
+      "drug_name": "diltiazem hydrochloride",
+      "fda_ndc_code": "43353-903"
+    },
+    {
+      "id": "335",
+      "drug_company": "Greenstone LLC",
+      "drug_name": "Amlodipine besylate and Atorvastatin calcium",
+      "fda_ndc_code": "59762-6711"
+    },
+    {
+      "id": "336",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Metaxalone",
+      "fda_ndc_code": "49349-945"
+    },
+    {
+      "id": "337",
+      "drug_company": "Uriel Pharmacy Inc.",
+      "drug_name": "Mandragora Rheum",
+      "fda_ndc_code": "48951-7015"
+    },
+    {
+      "id": "338",
+      "drug_company": "Alvogen, Inc",
+      "drug_name": "Gadopentetate dimeglumine",
+      "fda_ndc_code": "47781-147"
+    },
+    {
+      "id": "339",
+      "drug_company": "McKesson",
+      "drug_name": "SunMark Allergy Relief",
+      "fda_ndc_code": "49348-375"
+    },
+    {
+      "id": "340",
+      "drug_company": "Meijer Distribution, Inc.",
+      "drug_name": "Anticavity Rinse",
+      "fda_ndc_code": "41250-004"
+    },
+    {
+      "id": "341",
+      "drug_company": "Elizabeth Arden, Inc",
+      "drug_name": "FLAWLESS FINISH PERFECTLY NUDE MAKEUP BROAD SPECTRUM SUNSCREEN SPF 15 SHADE WARM CAPPUCCINO",
+      "fda_ndc_code": "67938-2025"
+    },
+    {
+      "id": "342",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Escitalopram Oxalate",
+      "fda_ndc_code": "54868-6375"
+    },
+    {
+      "id": "343",
+      "drug_company": "Hyland's",
+      "drug_name": "4 Kids Complete Cold and Mucus",
+      "fda_ndc_code": "54973-3179"
+    },
+    {
+      "id": "344",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Spironolactone",
+      "fda_ndc_code": "68084-207"
+    },
+    {
+      "id": "345",
+      "drug_company": "American Sales Company",
+      "drug_name": "Care One pain relief",
+      "fda_ndc_code": "41520-484"
+    },
+    {
+      "id": "346",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "Glycine",
+      "fda_ndc_code": "0338-0289"
+    },
+    {
+      "id": "347",
+      "drug_company": "Wal-Mart Stores Inc.",
+      "drug_name": "Hand Sanitizer",
+      "fda_ndc_code": "49035-220"
+    },
+    {
+      "id": "348",
+      "drug_company": "Preferred Pharmaceuticals, Inc.",
+      "drug_name": "Furosemide",
+      "fda_ndc_code": "68788-1966"
+    },
+    {
+      "id": "349",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "Clobetasol Propionate",
+      "fda_ndc_code": "51672-1350"
+    },
+    {
+      "id": "350",
+      "drug_company": "Pfizer Laboratories Div Pfizer Inc",
+      "drug_name": "CORZIDE",
+      "fda_ndc_code": "60793-284"
+    },
+    {
+      "id": "351",
+      "drug_company": "Pierre Fabre Dermo Cosmetique",
+      "drug_name": "HAUTE PROTECTION High Protection Tinted Compact BROAD SPECTRUM SPF 50 BEIGE",
+      "fda_ndc_code": "67015-1100"
+    },
+    {
+      "id": "352",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "Prednisone",
+      "fda_ndc_code": "49999-110"
+    },
+    {
+      "id": "353",
+      "drug_company": "AstraZeneca LP",
+      "drug_name": "ATACAND HCT",
+      "fda_ndc_code": "0186-0322"
+    },
+    {
+      "id": "354",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Oxycodone and Acetaminophen",
+      "fda_ndc_code": "68084-699"
+    },
+    {
+      "id": "355",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Smooth Brome",
+      "fda_ndc_code": "36987-2442"
+    },
+    {
+      "id": "356",
+      "drug_company": "Mission Hills S.A de C.V",
+      "drug_name": "Colgate Optic White",
+      "fda_ndc_code": "65954-560"
+    },
+    {
+      "id": "357",
+      "drug_company": "Macleods Pharmaceuticals Limited",
+      "drug_name": "Irbesartan",
+      "fda_ndc_code": "33342-049"
+    },
+    {
+      "id": "358",
+      "drug_company": "Medline Industries, Inc.",
+      "drug_name": "Soothe and Cool Free Moisture Barrier",
+      "fda_ndc_code": "53329-072"
+    },
+    {
+      "id": "359",
+      "drug_company": "Donovan Industries, Inc",
+      "drug_name": "DawnMist Deodorant Bar Soap No. 1",
+      "fda_ndc_code": "55504-0100"
+    },
+    {
+      "id": "360",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "ADVATE",
+      "fda_ndc_code": "0944-2948"
+    },
+    {
+      "id": "361",
+      "drug_company": "Gordon Laboratories",
+      "drug_name": "Formadon",
+      "fda_ndc_code": "10481-1050"
+    },
+    {
+      "id": "362",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Cherry Bing",
+      "fda_ndc_code": "36987-1313"
+    },
+    {
+      "id": "363",
+      "drug_company": "The Procter & Gamble Manufacturing Company [GO]",
+      "drug_name": "Vicks NyQuil Severe",
+      "fda_ndc_code": "37000-813"
+    },
+    {
+      "id": "364",
+      "drug_company": "Blu Pharmaceuticals, LLC",
+      "drug_name": "Doxycycline Hyclate",
+      "fda_ndc_code": "24658-312"
+    },
+    {
+      "id": "365",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Dry Eyes",
+      "fda_ndc_code": "37205-134"
+    },
+    {
+      "id": "366",
+      "drug_company": "Aphena Pharma Solutions - Tennessee, LLC",
+      "drug_name": "Lipitor",
+      "fda_ndc_code": "67544-247"
+    },
+    {
+      "id": "367",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "Naproxen",
+      "fda_ndc_code": "0904-6069"
+    },
+    {
+      "id": "368",
+      "drug_company": "Reed Therapeutics",
+      "drug_name": "Reed Therapeutics Pain Relieving Therapy",
+      "fda_ndc_code": "76437-609"
+    },
+    {
+      "id": "369",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "potassium chloride",
+      "fda_ndc_code": "61786-003"
+    },
+    {
+      "id": "370",
+      "drug_company": "Meda Pharmaceuticals Inc.",
+      "drug_name": "Optivar",
+      "fda_ndc_code": "0037-7025"
+    },
+    {
+      "id": "371",
+      "drug_company": "Aidarex Pharmaceuticals LLC",
+      "drug_name": "Nifedipine",
+      "fda_ndc_code": "33261-840"
+    },
+    {
+      "id": "372",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "Benicar Hct",
+      "fda_ndc_code": "35356-256"
+    },
+    {
+      "id": "373",
+      "drug_company": "Cardinal Health",
+      "drug_name": "MAXIPIME",
+      "fda_ndc_code": "55154-1056"
+    },
+    {
+      "id": "374",
+      "drug_company": "Antares Pharma, Inc.",
+      "drug_name": "Otrexup",
+      "fda_ndc_code": "54436-010"
+    },
+    {
+      "id": "375",
+      "drug_company": "Nexgen Pharma, Inc.",
+      "drug_name": "Mecamylamine Hydrochloride",
+      "fda_ndc_code": "0722-7183"
+    },
+    {
+      "id": "376",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "ACER NEGUNDO POLLEN",
+      "fda_ndc_code": "0268-1080"
+    },
+    {
+      "id": "377",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Isosorbide Dinitrate",
+      "fda_ndc_code": "55154-5406"
+    },
+    {
+      "id": "378",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "Levothyroxine Sodium",
+      "fda_ndc_code": "58118-1638"
+    },
+    {
+      "id": "379",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Medicated Chest",
+      "fda_ndc_code": "37205-356"
+    },
+    {
+      "id": "380",
+      "drug_company": "CVS Pharmacy",
+      "drug_name": "Mouth Sore Relief",
+      "fda_ndc_code": "59779-830"
+    },
+    {
+      "id": "381",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "Ciclopirox",
+      "fda_ndc_code": "51672-1323"
+    },
+    {
+      "id": "382",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Glipizide",
+      "fda_ndc_code": "54868-5210"
+    },
+    {
+      "id": "383",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Salicylic Acid",
+      "fda_ndc_code": "49781-115"
+    },
+    {
+      "id": "384",
+      "drug_company": "A P J Laboratories Limited",
+      "drug_name": "APTRIMAZOLE",
+      "fda_ndc_code": "46084-081"
+    },
+    {
+      "id": "385",
+      "drug_company": "SJ Creations, Inc.",
+      "drug_name": "Papaya Mango Antibacterial Foaming Hand Wash",
+      "fda_ndc_code": "43269-735"
+    },
+    {
+      "id": "386",
+      "drug_company": "L'Oreal USA Products Inc",
+      "drug_name": "Yves Saint Laurent",
+      "fda_ndc_code": "49967-521"
+    },
+    {
+      "id": "387",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Haloperidol",
+      "fda_ndc_code": "0781-1393"
+    },
+    {
+      "id": "388",
+      "drug_company": "Advance Pharmaceutical Inc.",
+      "drug_name": "GAS RELIEF",
+      "fda_ndc_code": "17714-019"
+    },
+    {
+      "id": "389",
+      "drug_company": "Vivier Pharma, Inc.",
+      "drug_name": "Clarite 4",
+      "fda_ndc_code": "67226-2040"
+    },
+    {
+      "id": "390",
+      "drug_company": "RUGBY LABORATORIES",
+      "drug_name": "Rugby GAS RELIEF",
+      "fda_ndc_code": "0536-1019"
+    },
+    {
+      "id": "391",
+      "drug_company": "ScieGen Pharmaceuticals, Inc.",
+      "drug_name": "levocetirizine dihydrochloride",
+      "fda_ndc_code": "50228-136"
+    },
+    {
+      "id": "392",
+      "drug_company": "Aurobindo Pharma Limited",
+      "drug_name": "Carvedilol",
+      "fda_ndc_code": "65862-144"
+    },
+    {
+      "id": "393",
+      "drug_company": "Xiamen Olivee Daily Use Chemical Co., Ltd.",
+      "drug_name": "Spatheraphy",
+      "fda_ndc_code": "56136-006"
+    },
+    {
+      "id": "394",
+      "drug_company": "Sam's West Inc",
+      "drug_name": "simply right ibuprofen",
+      "fda_ndc_code": "68196-604"
+    },
+    {
+      "id": "395",
+      "drug_company": "LABORATOIRES M&L",
+      "drug_name": "Verdon Outdoor Moisturizer SPF 30",
+      "fda_ndc_code": "10345-020"
+    },
+    {
+      "id": "396",
+      "drug_company": "SWEDISH ORPHAN BIOVITRUM AB (PUBL)",
+      "drug_name": "Orfadin",
+      "fda_ndc_code": "66658-105"
+    },
+    {
+      "id": "397",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "CHENOPODIUM ALBUM POLLEN",
+      "fda_ndc_code": "0268-1610"
+    },
+    {
+      "id": "398",
+      "drug_company": "Sanofi-Aventis U.S. LLC",
+      "drug_name": "Apidra",
+      "fda_ndc_code": "0088-2500"
+    },
+    {
+      "id": "399",
+      "drug_company": "Target Corporation",
+      "drug_name": "up and up antibiotic",
+      "fda_ndc_code": "11673-067"
+    },
+    {
+      "id": "400",
+      "drug_company": "L Perrigo Company",
+      "drug_name": "Good Sense aspirin",
+      "fda_ndc_code": "0113-0274"
+    },
+    {
+      "id": "401",
+      "drug_company": "Contract Pharmacy Services-PA",
+      "drug_name": "Clindamycin Hydrochloride",
+      "fda_ndc_code": "67046-084"
+    },
+    {
+      "id": "402",
+      "drug_company": "Roxane Laboratories, Inc",
+      "drug_name": "Dexamethasone",
+      "fda_ndc_code": "0054-3177"
+    },
+    {
+      "id": "403",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "IFEX",
+      "fda_ndc_code": "0338-3991"
+    },
+    {
+      "id": "404",
+      "drug_company": "Janssen Pharmaceuticals, Inc.",
+      "drug_name": "ELMIRON",
+      "fda_ndc_code": "50458-098"
+    },
+    {
+      "id": "405",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "Metoprolol Tartrate",
+      "fda_ndc_code": "0904-6034"
+    },
+    {
+      "id": "406",
+      "drug_company": "Wockhardt Limited",
+      "drug_name": "Lamotrigine",
+      "fda_ndc_code": "55648-274"
+    },
+    {
+      "id": "407",
+      "drug_company": "Aton Pharma, Inc.",
+      "drug_name": "Timoptic",
+      "fda_ndc_code": "25010-813"
+    },
+    {
+      "id": "408",
+      "drug_company": "Goldline Laboratories, Inc.",
+      "drug_name": "Senna-S",
+      "fda_ndc_code": "0182-1113"
+    },
+    {
+      "id": "409",
+      "drug_company": "A-S Medication Solutions LLC",
+      "drug_name": "Diethylpropion HCl Controlled-Release",
+      "fda_ndc_code": "54569-0396"
+    },
+    {
+      "id": "410",
+      "drug_company": "Eau Zone Oils & Fragrances LTD",
+      "drug_name": "Shunga",
+      "fda_ndc_code": "63240-5100"
+    },
+    {
+      "id": "411",
+      "drug_company": "Apotex Corp.",
+      "drug_name": "Gabapentin",
+      "fda_ndc_code": "60505-2552"
+    },
+    {
+      "id": "412",
+      "drug_company": "JMD All Star Impex Inc.",
+      "drug_name": "Cold Rub",
+      "fda_ndc_code": "51444-001"
+    },
+    {
+      "id": "413",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Coffee",
+      "fda_ndc_code": "36987-1634"
+    },
+    {
+      "id": "414",
+      "drug_company": "Clinical Medical Services Inc.",
+      "drug_name": "Oxygen",
+      "fda_ndc_code": "67191-001"
+    },
+    {
+      "id": "415",
+      "drug_company": "Best Choice",
+      "drug_name": "Sore Throat Cherry",
+      "fda_ndc_code": "63941-164"
+    },
+    {
+      "id": "416",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Niaspan",
+      "fda_ndc_code": "55154-0626"
+    },
+    {
+      "id": "417",
+      "drug_company": "Avon Products, Inc.",
+      "drug_name": "Foot Works Healthy",
+      "fda_ndc_code": "10096-0272"
+    },
+    {
+      "id": "418",
+      "drug_company": "Elizabeth Arden, Inc",
+      "drug_name": "Flawless Finish Dual Perfection Makeup SPF 8 Buff",
+      "fda_ndc_code": "67938-1161"
+    },
+    {
+      "id": "419",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Sulfamethoxazole and Trimethoprim",
+      "fda_ndc_code": "54868-0276"
+    },
+    {
+      "id": "420",
+      "drug_company": "Conopco Inc. d/b/a Unilever",
+      "drug_name": "Dove DermaSeries",
+      "fda_ndc_code": "64942-1305"
+    },
+    {
+      "id": "421",
+      "drug_company": "Premier Value",
+      "drug_name": "Childrens Ibuprofen",
+      "fda_ndc_code": "68016-255"
+    },
+    {
+      "id": "422",
+      "drug_company": "Conju Inc",
+      "drug_name": "Conju Princess UV Sun Block",
+      "fda_ndc_code": "59915-2001"
+    },
+    {
+      "id": "423",
+      "drug_company": "Procter and Gamble Manufacturing Company",
+      "drug_name": "Old Spice",
+      "fda_ndc_code": "37000-378"
+    },
+    {
+      "id": "424",
+      "drug_company": "STAT RX USA LLC",
+      "drug_name": "FLOMAX",
+      "fda_ndc_code": "16590-489"
+    },
+    {
+      "id": "425",
+      "drug_company": "Best Choice",
+      "drug_name": "Tussin DM",
+      "fda_ndc_code": "63941-218"
+    },
+    {
+      "id": "426",
+      "drug_company": "Mission Hills S.A de C.V",
+      "drug_name": "COLGATE 2IN1",
+      "fda_ndc_code": "65954-355"
+    },
+    {
+      "id": "427",
+      "drug_company": "Hospira, Inc.",
+      "drug_name": "Carbocaine",
+      "fda_ndc_code": "0409-1067"
+    },
+    {
+      "id": "428",
+      "drug_company": "Energizer Personal Care LLC",
+      "drug_name": "BANANA BOAT",
+      "fda_ndc_code": "63354-450"
+    },
+    {
+      "id": "429",
+      "drug_company": "Accord Healthcare, Inc.",
+      "drug_name": "Finasteride",
+      "fda_ndc_code": "16729-089"
+    },
+    {
+      "id": "430",
+      "drug_company": "A-S Medication Solutions LLC",
+      "drug_name": "Lyrica",
+      "fda_ndc_code": "54569-6239"
+    },
+    {
+      "id": "431",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Levetiracetam",
+      "fda_ndc_code": "68084-337"
+    },
+    {
+      "id": "432",
+      "drug_company": "Johnson & Johnson Healthcare Products, Division of McNEIL-PPC, Inc.",
+      "drug_name": "Listerine Advanced with Tartar Protection Antiseptic",
+      "fda_ndc_code": "42002-407"
+    },
+    {
+      "id": "433",
+      "drug_company": "Eli Lilly and Company",
+      "drug_name": "Zyprexa",
+      "fda_ndc_code": "0002-4116"
+    },
+    {
+      "id": "434",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Chantix",
+      "fda_ndc_code": "21695-946"
+    },
+    {
+      "id": "435",
+      "drug_company": "Legacy Pharmaceutical Packaging",
+      "drug_name": "Escitalopram",
+      "fda_ndc_code": "68645-447"
+    },
+    {
+      "id": "436",
+      "drug_company": "Target Corporation",
+      "drug_name": "up and up adult cough formula dm max",
+      "fda_ndc_code": "11673-799"
+    },
+    {
+      "id": "437",
+      "drug_company": "Watson Laboratories, Inc.",
+      "drug_name": "Nateglinide",
+      "fda_ndc_code": "0591-3355"
+    },
+    {
+      "id": "438",
+      "drug_company": "McKesson Contract Packaging",
+      "drug_name": "Isosorbide",
+      "fda_ndc_code": "76237-189"
+    },
+    {
+      "id": "439",
+      "drug_company": "Creekwood Pharmaceuticals Inc.",
+      "drug_name": "Dimetane",
+      "fda_ndc_code": "15310-106"
+    },
+    {
+      "id": "440",
+      "drug_company": "Golden State Medical Supply, Inc.",
+      "drug_name": "clopidogrel bisulfate",
+      "fda_ndc_code": "60429-301"
+    },
+    {
+      "id": "441",
+      "drug_company": "H.J. Harkins Company, Inc.",
+      "drug_name": "Nystatin",
+      "fda_ndc_code": "76519-1007"
+    },
+    {
+      "id": "442",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "DARANIDE",
+      "fda_ndc_code": "51672-4144"
+    },
+    {
+      "id": "443",
+      "drug_company": "Fluoritab Corporation",
+      "drug_name": "FLUORIDE DROPS",
+      "fda_ndc_code": "0288-5523"
+    },
+    {
+      "id": "444",
+      "drug_company": "Marnel Pharmaceuticals, Inc.",
+      "drug_name": "Margesic",
+      "fda_ndc_code": "0682-0804"
+    },
+    {
+      "id": "445",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Chlordiazepoxide Hydrochloride",
+      "fda_ndc_code": "49349-915"
+    },
+    {
+      "id": "446",
+      "drug_company": "Procter & Gamble Manufacturing Co.",
+      "drug_name": "Head and Shoulders 2in1",
+      "fda_ndc_code": "37000-326"
+    },
+    {
+      "id": "447",
+      "drug_company": "Legacy Pharmaceutical Packaging",
+      "drug_name": "Clopidogrel",
+      "fda_ndc_code": "68645-430"
+    },
+    {
+      "id": "448",
+      "drug_company": "H.J. Harkins Company, Inc.",
+      "drug_name": "Triamcinolone Acetonide",
+      "fda_ndc_code": "52959-096"
+    },
+    {
+      "id": "449",
+      "drug_company": "Milk & Co Pty Ltd",
+      "drug_name": "Face Moisturiser",
+      "fda_ndc_code": "61671-004"
+    },
+    {
+      "id": "450",
+      "drug_company": "Kay Chemical Co.",
+      "drug_name": "Marquis",
+      "fda_ndc_code": "63146-104"
+    },
+    {
+      "id": "451",
+      "drug_company": "Contract Pharmacy Services-PA",
+      "drug_name": "Indomethacin",
+      "fda_ndc_code": "67046-330"
+    },
+    {
+      "id": "452",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Ramipril",
+      "fda_ndc_code": "49349-313"
+    },
+    {
+      "id": "453",
+      "drug_company": "BCM Cosmetique SAS",
+      "drug_name": "No7 Dual Action Tinted Moisturiser Medium",
+      "fda_ndc_code": "61589-1913"
+    },
+    {
+      "id": "454",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Nisoldipine",
+      "fda_ndc_code": "0378-2223"
+    },
+    {
+      "id": "455",
+      "drug_company": "Carilion Materials Management",
+      "drug_name": "COREG",
+      "fda_ndc_code": "68151-5049"
+    },
+    {
+      "id": "456",
+      "drug_company": "SUPERVALU INC.",
+      "drug_name": "EQUALINE",
+      "fda_ndc_code": "41163-163"
+    },
+    {
+      "id": "457",
+      "drug_company": "Deseret Biologicals, Inc.",
+      "drug_name": "Healing Support",
+      "fda_ndc_code": "43742-0382"
+    },
+    {
+      "id": "458",
+      "drug_company": "Qualitest Pharmaceuticals",
+      "drug_name": "Meperidine Hydrochloride",
+      "fda_ndc_code": "0603-4415"
+    },
+    {
+      "id": "459",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "Promethazine Hydrochloride",
+      "fda_ndc_code": "0904-6252"
+    },
+    {
+      "id": "460",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Levothyroxine sodium",
+      "fda_ndc_code": "52125-755"
+    },
+    {
+      "id": "461",
+      "drug_company": "Universal Distribution Center LLC",
+      "drug_name": "Isopropyl Rubbing Alcohol 70%",
+      "fda_ndc_code": "52000-010"
+    },
+    {
+      "id": "462",
+      "drug_company": "Beacon Promotions, Inc.",
+      "drug_name": "Coconut Sunscreen Lip Moisturizer",
+      "fda_ndc_code": "75866-302"
+    },
+    {
+      "id": "463",
+      "drug_company": "Cardinal Health (Leader)",
+      "drug_name": "Stool Softener plus Laxative",
+      "fda_ndc_code": "37205-251"
+    },
+    {
+      "id": "464",
+      "drug_company": "Meditrend, Inc. DBA Progena Professional Formulations",
+      "drug_name": "Allergena",
+      "fda_ndc_code": "62713-816"
+    },
+    {
+      "id": "465",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Levothyroxine Sodium",
+      "fda_ndc_code": "63629-2806"
+    },
+    {
+      "id": "466",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Furosemide",
+      "fda_ndc_code": "55154-4915"
+    },
+    {
+      "id": "467",
+      "drug_company": "Sanum-Kehlbeck GmbH & Co. KG",
+      "drug_name": "Pleo Cal",
+      "fda_ndc_code": "60681-0113"
+    },
+    {
+      "id": "468",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Tarka",
+      "fda_ndc_code": "54868-5311"
+    },
+    {
+      "id": "469",
+      "drug_company": "SJ Creations, Inc.",
+      "drug_name": "Sea Breeze Antibacterial Foaming Hand Wash",
+      "fda_ndc_code": "43269-845"
+    },
+    {
+      "id": "470",
+      "drug_company": "SPF Ventures, LLC",
+      "drug_name": "Brush on Block Mineral Sunscreen Broad Spectrum SPF 30",
+      "fda_ndc_code": "58274-006"
+    },
+    {
+      "id": "471",
+      "drug_company": "King Bio Inc.",
+      "drug_name": "Regional Allergies Rocky Mtns. U.S.",
+      "fda_ndc_code": "57955-8200"
+    },
+    {
+      "id": "472",
+      "drug_company": "Rodan & Fields, LLC",
+      "drug_name": "Unblemish",
+      "fda_ndc_code": "14222-2000"
+    },
+    {
+      "id": "473",
+      "drug_company": "Walgreen Company",
+      "drug_name": "Daytime Cold and Flu Relief",
+      "fda_ndc_code": "0363-1000"
+    },
+    {
+      "id": "474",
+      "drug_company": "Jiangsu Province JianErKang Medical Dressing Co. ,Ltd.",
+      "drug_name": "Lemon Glycerin",
+      "fda_ndc_code": "34645-2105"
+    },
+    {
+      "id": "475",
+      "drug_company": "BCM Ltd",
+      "drug_name": "No7 Rebalancing Day Fluid Sunscreen SPF 15",
+      "fda_ndc_code": "11489-069"
+    },
+    {
+      "id": "476",
+      "drug_company": "Heraeus Kulzer LLC",
+      "drug_name": "Venus White",
+      "fda_ndc_code": "62566-001"
+    },
+    {
+      "id": "477",
+      "drug_company": "Native Remedies LLC",
+      "drug_name": "Skin Dr",
+      "fda_ndc_code": "68703-005"
+    },
+    {
+      "id": "478",
+      "drug_company": "OMP, INC.",
+      "drug_name": "ELASTIDERM DECOLLETAGE SKIN LIGHTENING COMPLEX",
+      "fda_ndc_code": "62032-120"
+    },
+    {
+      "id": "479",
+      "drug_company": "Valeant Pharmaceuticals North America LLC",
+      "drug_name": "ANCOBON",
+      "fda_ndc_code": "0187-3554"
+    },
+    {
+      "id": "480",
+      "drug_company": "Uriel Pharmacy Inc.",
+      "drug_name": "Cortisonum 30 Special Order",
+      "fda_ndc_code": "48951-3133"
+    },
+    {
+      "id": "481",
+      "drug_company": "Eight and Company",
+      "drug_name": "Sprayology Rejuvenation Plus",
+      "fda_ndc_code": "61096-0035"
+    },
+    {
+      "id": "482",
+      "drug_company": "TROY MANUFACTURING, INC",
+      "drug_name": "EXTRA STRENGTH STOPAIN COLD PAIN RELIEVING ROLL ON",
+      "fda_ndc_code": "63936-8523"
+    },
+    {
+      "id": "483",
+      "drug_company": "West-ward Pharmaceutical Corp",
+      "drug_name": "Escitalopram",
+      "fda_ndc_code": "0143-9807"
+    },
+    {
+      "id": "484",
+      "drug_company": "ORIGINS NATURAL RESOURCES INC.",
+      "drug_name": "PLANTSCRIPTION ANTI AGING OIL FREE BROAD SPECTRUM SPF 25",
+      "fda_ndc_code": "59427-007"
+    },
+    {
+      "id": "485",
+      "drug_company": "Niconovum USA Inc.",
+      "drug_name": "Zonnic Nicotine Polacrilex",
+      "fda_ndc_code": "42884-352"
+    },
+    {
+      "id": "486",
+      "drug_company": "Hospira, Inc.",
+      "drug_name": "Neut Sodium Bicarbonate",
+      "fda_ndc_code": "0409-6609"
+    },
+    {
+      "id": "487",
+      "drug_company": "OMP, INC.",
+      "drug_name": "CONDITION AND ENHANCE SYSTEM",
+      "fda_ndc_code": "62032-508"
+    },
+    {
+      "id": "488",
+      "drug_company": "Akorn, Inc.",
+      "drug_name": "COSOPT PF",
+      "fda_ndc_code": "17478-604"
+    },
+    {
+      "id": "489",
+      "drug_company": "Rite Aid Corporation",
+      "drug_name": "Nicotine",
+      "fda_ndc_code": "11822-0957"
+    },
+    {
+      "id": "490",
+      "drug_company": "ECR Pharmaceuticals",
+      "drug_name": "TussiCaps",
+      "fda_ndc_code": "0095-0054"
+    },
+    {
+      "id": "491",
+      "drug_company": "STAT RX USA LLC",
+      "drug_name": "ZANAFLEX",
+      "fda_ndc_code": "16590-871"
+    },
+    {
+      "id": "492",
+      "drug_company": "KAISER FOUNDATION HOSPITALS",
+      "drug_name": "Trazodone Hydrochloride",
+      "fda_ndc_code": "0179-1118"
+    },
+    {
+      "id": "493",
+      "drug_company": "Silarx Pharmaceuticals, Inc",
+      "drug_name": "Hydroxyzine",
+      "fda_ndc_code": "54838-502"
+    },
+    {
+      "id": "494",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Doxycycline Hyclate",
+      "fda_ndc_code": "54868-0023"
+    },
+    {
+      "id": "495",
+      "drug_company": "Perrigo New York Inc",
+      "drug_name": "Ibuprofen",
+      "fda_ndc_code": "45802-952"
+    },
+    {
+      "id": "496",
+      "drug_company": "Raining Rose, Inc.",
+      "drug_name": "Natural SUN Saving Face",
+      "fda_ndc_code": "65692-0266"
+    },
+    {
+      "id": "497",
+      "drug_company": "Janssen Pharmaceuticals, Inc.",
+      "drug_name": "RISPERDAL M-TAB",
+      "fda_ndc_code": "50458-335"
+    },
+    {
+      "id": "498",
+      "drug_company": "GlaxoSmithKline LLC",
+      "drug_name": "ZOFRAN",
+      "fda_ndc_code": "0173-0570"
+    },
+    {
+      "id": "499",
+      "drug_company": "Mylan Institutional Inc.",
+      "drug_name": "Chlordiazepoxide Hydrochloride",
+      "fda_ndc_code": "51079-141"
+    },
+    {
+      "id": "500",
+      "drug_company": "DZA Brands LLC",
+      "drug_name": "healthy accents nighttime cold and flu",
+      "fda_ndc_code": "55316-056"
+    },
+    {
+      "id": "501",
+      "drug_company": "Mckesson",
+      "drug_name": "gas relief",
+      "fda_ndc_code": "49348-863"
+    },
+    {
+      "id": "502",
+      "drug_company": "Babor Cosmetics America, Corp",
+      "drug_name": "BABOR Baborganic Biological Enzyme Cleanser",
+      "fda_ndc_code": "44924-003"
+    },
+    {
+      "id": "503",
+      "drug_company": "VIATREXX BIO INCORPORATED",
+      "drug_name": "Immunexx",
+      "fda_ndc_code": "63776-244"
+    },
+    {
+      "id": "504",
+      "drug_company": "L'Oreal USA Products Inc",
+      "drug_name": "LOreal Paris Advanced Suncare Silky Sheer Face 50 Plus Broad Spectrum SPF 50 Plus Sunscreen",
+      "fda_ndc_code": "49967-328"
+    },
+    {
+      "id": "505",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Apricot",
+      "fda_ndc_code": "36987-1286"
+    },
+    {
+      "id": "506",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Sertraline Hydrochloride",
+      "fda_ndc_code": "49349-914"
+    },
+    {
+      "id": "507",
+      "drug_company": "Ventura Corporation LTD.",
+      "drug_name": "ESIKA Perfect Match",
+      "fda_ndc_code": "13537-454"
+    },
+    {
+      "id": "508",
+      "drug_company": "Ranbaxy Pharmaceuticals Inc.",
+      "drug_name": "ONDANSETRON",
+      "fda_ndc_code": "63304-458"
+    },
+    {
+      "id": "509",
+      "drug_company": "Conopco Inc. d/b/a Unilever",
+      "drug_name": "Suave",
+      "fda_ndc_code": "64942-1142"
+    },
+    {
+      "id": "510",
+      "drug_company": "Teva Pharmaceuticals USA Inc",
+      "drug_name": "Enalapril Maleate",
+      "fda_ndc_code": "0093-0028"
+    },
+    {
+      "id": "511",
+      "drug_company": "Unifirst First Aid Corporation",
+      "drug_name": "First Aid Eye Wash",
+      "fda_ndc_code": "47682-411"
+    },
+    {
+      "id": "512",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "ZALEPLON",
+      "fda_ndc_code": "63629-3906"
+    },
+    {
+      "id": "513",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Phoma glomerata",
+      "fda_ndc_code": "36987-2063"
+    },
+    {
+      "id": "514",
+      "drug_company": "Rite Aid Corporation",
+      "drug_name": "miconazole 1",
+      "fda_ndc_code": "11822-0737"
+    },
+    {
+      "id": "515",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "METFORMIN HYDROCHLORIDE",
+      "fda_ndc_code": "63629-2883"
+    },
+    {
+      "id": "516",
+      "drug_company": "Meijer Distribution Inc",
+      "drug_name": "MEIJER",
+      "fda_ndc_code": "41250-000"
+    },
+    {
+      "id": "517",
+      "drug_company": "Aurobindo Pharma Limited",
+      "drug_name": "Olanzapine",
+      "fda_ndc_code": "65862-563"
+    },
+    {
+      "id": "518",
+      "drug_company": "A-S Medication Solutions LLC",
+      "drug_name": "Penicillin V Potassium",
+      "fda_ndc_code": "54569-2710"
+    },
+    {
+      "id": "519",
+      "drug_company": "Linde Eckstein GmbH + Co. KG",
+      "drug_name": "Beautipharm Eye Care Balm",
+      "fda_ndc_code": "6889-0319"
+    },
+    {
+      "id": "520",
+      "drug_company": "L. Perrigo Company",
+      "drug_name": "good sense pain relief",
+      "fda_ndc_code": "0113-0175"
+    },
+    {
+      "id": "521",
+      "drug_company": "InLight Creation, LLC.",
+      "drug_name": "E.O.L.",
+      "fda_ndc_code": "53405-0004"
+    },
+    {
+      "id": "522",
+      "drug_company": "Mountain Top Labs, LLC",
+      "drug_name": "GO TIME",
+      "fda_ndc_code": "53063-1113"
+    },
+    {
+      "id": "523",
+      "drug_company": "McKesson",
+      "drug_name": "Fiber original texture",
+      "fda_ndc_code": "49348-166"
+    },
+    {
+      "id": "524",
+      "drug_company": "A-S Medication Solutions LLC",
+      "drug_name": "Marcaine",
+      "fda_ndc_code": "54569-1660"
+    },
+    {
+      "id": "525",
+      "drug_company": "Zhejiang Blue Dream Cosmetics Co., Ltd.",
+      "drug_name": "Red Apple Antibacterial Hand",
+      "fda_ndc_code": "34460-6001"
+    },
+    {
+      "id": "526",
+      "drug_company": "Cardinal Health",
+      "drug_name": "HYDROCODONE BITARTRATE AND ACETAMINOPHEN",
+      "fda_ndc_code": "55154-7273"
+    },
+    {
+      "id": "527",
+      "drug_company": "BioActive Nutritional, Inc.",
+      "drug_name": "Candida",
+      "fda_ndc_code": "43857-0177"
+    },
+    {
+      "id": "528",
+      "drug_company": "McKesson",
+      "drug_name": "health mart acid reducer",
+      "fda_ndc_code": "62011-0144"
+    },
+    {
+      "id": "529",
+      "drug_company": "Walgreen Company",
+      "drug_name": "pain and fever",
+      "fda_ndc_code": "0363-0590"
+    },
+    {
+      "id": "530",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Canadian Blue Grass",
+      "fda_ndc_code": "36987-2280"
+    },
+    {
+      "id": "531",
+      "drug_company": "ENCHANTE ACCESSORIES INC.",
+      "drug_name": "Body Luxuries Dahlia Blossom Scented Waterless Anti Bacterial Hand gel",
+      "fda_ndc_code": "50563-146"
+    },
+    {
+      "id": "532",
+      "drug_company": "Indiana Botanic Gardens",
+      "drug_name": "Homeopathic Diarrhea Formula",
+      "fda_ndc_code": "10578-027"
+    },
+    {
+      "id": "533",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "GAMMAGARD",
+      "fda_ndc_code": "0944-2656"
+    },
+    {
+      "id": "534",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Fluoxetine",
+      "fda_ndc_code": "55154-1341"
+    },
+    {
+      "id": "535",
+      "drug_company": "Family Dollar Services Inc",
+      "drug_name": "Therapeutic T Plus",
+      "fda_ndc_code": "55319-205"
+    },
+    {
+      "id": "536",
+      "drug_company": "Bliss World LLC",
+      "drug_name": "no zit sherlock acnespot treatment",
+      "fda_ndc_code": "67038-104"
+    },
+    {
+      "id": "537",
+      "drug_company": "MOBERG PHARMA NORTH AMERICA LLC",
+      "drug_name": "Domeboro",
+      "fda_ndc_code": "16864-240"
+    },
+    {
+      "id": "538",
+      "drug_company": "Jets, Sets, & Elephants Beauty Corp.",
+      "drug_name": "Antibacterial Foaming Hand Cleanser",
+      "fda_ndc_code": "50988-178"
+    },
+    {
+      "id": "539",
+      "drug_company": "Par Pharmaceutical, Inc.",
+      "drug_name": "Potassium Chloride",
+      "fda_ndc_code": "10370-219"
+    },
+    {
+      "id": "540",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Black Pepper",
+      "fda_ndc_code": "36987-1769"
+    },
+    {
+      "id": "541",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Clonidine Hydrochloride",
+      "fda_ndc_code": "54868-0048"
+    },
+    {
+      "id": "542",
+      "drug_company": "HART Health",
+      "drug_name": "HYDROCORTISONE",
+      "fda_ndc_code": "50332-0042"
+    },
+    {
+      "id": "543",
+      "drug_company": "Roxane Laboratories, Inc",
+      "drug_name": "Megestrol Acetate",
+      "fda_ndc_code": "0054-8604"
+    },
+    {
+      "id": "544",
+      "drug_company": "PHARMAZEUTISCHE FABRIK DR. RECKEWEG & CO",
+      "drug_name": "",
+      "fda_ndc_code": "53346-1306"
+    },
+    {
+      "id": "545",
+      "drug_company": "SHISEIDO CO., LTD.",
+      "drug_name": "CLE DE PEAU BEAUTE PW FOUNDATION s",
+      "fda_ndc_code": "52685-369"
+    },
+    {
+      "id": "546",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Naproxen",
+      "fda_ndc_code": "55289-297"
+    },
+    {
+      "id": "547",
+      "drug_company": "Vagabond Welding Supply",
+      "drug_name": "OXYGEN",
+      "fda_ndc_code": "58162-100"
+    },
+    {
+      "id": "548",
+      "drug_company": "Aphena Pharma Solutions - Tennessee, LLC",
+      "drug_name": "Gabapentin",
+      "fda_ndc_code": "67544-361"
+    },
+    {
+      "id": "549",
+      "drug_company": "Blenheim Pharmacal, Inc.",
+      "drug_name": "Penicillin V Potassium",
+      "fda_ndc_code": "10544-296"
+    },
+    {
+      "id": "550",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "SALSOLA KALI POLLEN",
+      "fda_ndc_code": "0268-1456"
+    },
+    {
+      "id": "551",
+      "drug_company": "Philosophy, Inc.",
+      "drug_name": "Hope In A Jar SPF 25",
+      "fda_ndc_code": "50184-6200"
+    },
+    {
+      "id": "552",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Pecan Pollen",
+      "fda_ndc_code": "36987-2929"
+    },
+    {
+      "id": "553",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Warfarin Sodium",
+      "fda_ndc_code": "49349-140"
+    },
+    {
+      "id": "554",
+      "drug_company": "HOMEOLAB USA INC",
+      "drug_name": "HEPAR SULPHURIS CALCAREUM",
+      "fda_ndc_code": "60512-1022"
+    },
+    {
+      "id": "555",
+      "drug_company": "American Health Packaging",
+      "drug_name": "acyclovir",
+      "fda_ndc_code": "68084-108"
+    },
+    {
+      "id": "556",
+      "drug_company": "PHARMACOSMETIC-DIAFARM",
+      "drug_name": "Athomer baby",
+      "fda_ndc_code": "54753-003"
+    },
+    {
+      "id": "557",
+      "drug_company": "Santarus, Inc.",
+      "drug_name": "Fenoglide",
+      "fda_ndc_code": "68012-495"
+    },
+    {
+      "id": "558",
+      "drug_company": "Carlsbad Technology, Inc.",
+      "drug_name": "Cephalexin",
+      "fda_ndc_code": "61442-161"
+    },
+    {
+      "id": "559",
+      "drug_company": "Garrett County Memorial Hospital",
+      "drug_name": "Oxygen",
+      "fda_ndc_code": "54706-0001"
+    },
+    {
+      "id": "560",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Loratadineantihistamine",
+      "fda_ndc_code": "52125-218"
+    },
+    {
+      "id": "561",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Penicillium Mixture",
+      "fda_ndc_code": "49288-0364"
+    },
+    {
+      "id": "562",
+      "drug_company": "Elizabeth Arden, Inc",
+      "drug_name": "Flawless Finish Bare Perfection Makeup SPF 8 Perfect Beige",
+      "fda_ndc_code": "67938-0860"
+    },
+    {
+      "id": "563",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Prostatone",
+      "fda_ndc_code": "57520-0551"
+    },
+    {
+      "id": "564",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Effexor",
+      "fda_ndc_code": "21695-045"
+    },
+    {
+      "id": "565",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Treatment Set TS351315",
+      "fda_ndc_code": "49288-0960"
+    },
+    {
+      "id": "566",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Hydrocodone Bitartrate and Acetaminophen",
+      "fda_ndc_code": "52125-295"
+    },
+    {
+      "id": "567",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Aspergillus flavus",
+      "fda_ndc_code": "36987-1867"
+    },
+    {
+      "id": "568",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "sotalol hydrochloride",
+      "fda_ndc_code": "21695-397"
+    },
+    {
+      "id": "569",
+      "drug_company": "Ranbaxy Pharmaceuticals Inc.",
+      "drug_name": "Benazepril Hydrochloride",
+      "fda_ndc_code": "63304-337"
+    },
+    {
+      "id": "570",
+      "drug_company": "Accord Healthcare Inc",
+      "drug_name": "Mitomycin",
+      "fda_ndc_code": "16729-246"
+    },
+    {
+      "id": "571",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Ceftriaxone Sodium",
+      "fda_ndc_code": "52125-546"
+    },
+    {
+      "id": "572",
+      "drug_company": "Northstar RxLLC",
+      "drug_name": "HydrOXYzine Hydrochloride",
+      "fda_ndc_code": "16714-082"
+    },
+    {
+      "id": "573",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "White Alder",
+      "fda_ndc_code": "36987-2469"
+    },
+    {
+      "id": "574",
+      "drug_company": "Johnson & Johnson Consumer Products Company, Division of Johnson & Johnson Consumer Companies, Inc.",
+      "drug_name": "Ambi Even and Clear Daily Moisturizer",
+      "fda_ndc_code": "58232-0606"
+    },
+    {
+      "id": "575",
+      "drug_company": "Rite Aid",
+      "drug_name": "Pain Relief Aspirin",
+      "fda_ndc_code": "11822-0157"
+    },
+    {
+      "id": "576",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "CENTER-AL - PLANTAGO LANCEOLATA POLLEN",
+      "fda_ndc_code": "0268-0147"
+    },
+    {
+      "id": "577",
+      "drug_company": "Pro-ventas S.A. de C.V.",
+      "drug_name": "CALCID",
+      "fda_ndc_code": "24202-001"
+    },
+    {
+      "id": "578",
+      "drug_company": "Geiss, Destin and Dunn, Inc.",
+      "drug_name": "Goodsense Oral Pain Relief",
+      "fda_ndc_code": "50804-191"
+    },
+    {
+      "id": "579",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Dextroamphetamine Saccharate, Amphetamine Aspartate, Dextroamphetamine Sulfate and Amphetamine Sulfate",
+      "fda_ndc_code": "54868-6192"
+    },
+    {
+      "id": "580",
+      "drug_company": "AstraZeneca Pharmaceuticals LP",
+      "drug_name": "CASODEX",
+      "fda_ndc_code": "0310-0705"
+    },
+    {
+      "id": "581",
+      "drug_company": "Jubilant HollisterStier LLC",
+      "drug_name": "Pollens - Trees, Palm, Queen Cocos plumosa",
+      "fda_ndc_code": "65044-2074"
+    },
+    {
+      "id": "582",
+      "drug_company": "Pharmacia and Upjohn Company",
+      "drug_name": "Solu-Cortef",
+      "fda_ndc_code": "0009-0005"
+    },
+    {
+      "id": "583",
+      "drug_company": "MSD Consumer Care, Inc.",
+      "drug_name": "Coppertone Clearly Sheer For Beach and Pool",
+      "fda_ndc_code": "11523-7368"
+    },
+    {
+      "id": "584",
+      "drug_company": "L?Oreal USA Products Inc",
+      "drug_name": "LOreal Paris Advanced Suncare Silky Sheer BB Face 50 Plus Broad Spectrum SPF 50 Plus Sunscreen",
+      "fda_ndc_code": "49967-556"
+    },
+    {
+      "id": "585",
+      "drug_company": "Elizabeth Arden, Inc",
+      "drug_name": "Flawless Finish Dual Perfection Makeup SPF 8 Vanilla",
+      "fda_ndc_code": "67938-1157"
+    },
+    {
+      "id": "586",
+      "drug_company": "State of Florida DOH Central Pharmacy",
+      "drug_name": "Cyclobenzaprine Hydrochloride",
+      "fda_ndc_code": "53808-0639"
+    },
+    {
+      "id": "587",
+      "drug_company": "Reckitt Benckiser LLC",
+      "drug_name": "Clearasil Ultra",
+      "fda_ndc_code": "63824-314"
+    },
+    {
+      "id": "588",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "POPULUS ALBA POLLEN",
+      "fda_ndc_code": "0268-1408"
+    },
+    {
+      "id": "589",
+      "drug_company": "University Medical Pharmaceuticals Corp",
+      "drug_name": "AF Foam Sensitive Acne Pore Cleanser",
+      "fda_ndc_code": "50544-304"
+    },
+    {
+      "id": "590",
+      "drug_company": "Lifetech Resources, LLC",
+      "drug_name": "Desert Bambu",
+      "fda_ndc_code": "65643-418"
+    },
+    {
+      "id": "591",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "good neighbor pharmacy pain relief",
+      "fda_ndc_code": "63629-5036"
+    },
+    {
+      "id": "592",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "CASEIN",
+      "fda_ndc_code": "0268-6118"
+    },
+    {
+      "id": "593",
+      "drug_company": "AnazaoHealth Corporation",
+      "drug_name": "SIncalide",
+      "fda_ndc_code": "51808-203"
+    },
+    {
+      "id": "594",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "Metformin Hydrochloride",
+      "fda_ndc_code": "58118-7212"
+    },
+    {
+      "id": "595",
+      "drug_company": "Actavis Elizabeth LLC",
+      "drug_name": "Morphine sulfate",
+      "fda_ndc_code": "0228-3506"
+    },
+    {
+      "id": "596",
+      "drug_company": "Dr. Reddy's Laboratories Limited",
+      "drug_name": "Risperidone",
+      "fda_ndc_code": "55111-207"
+    },
+    {
+      "id": "597",
+      "drug_company": "Meijer Distribution Inc",
+      "drug_name": "Citroma",
+      "fda_ndc_code": "41250-380"
+    },
+    {
+      "id": "598",
+      "drug_company": "Hyland's",
+      "drug_name": "Motion Sickness",
+      "fda_ndc_code": "54973-9147"
+    },
+    {
+      "id": "599",
+      "drug_company": "Hikma Pharmaceutical",
+      "drug_name": "Modafinil",
+      "fda_ndc_code": "59115-070"
+    },
+    {
+      "id": "600",
+      "drug_company": "Anna Lotan Ltd",
+      "drug_name": "anna lotan PRO Protective LIGHTENING CARE UVA/UVB SPF 15 For Sun Damaged Skin",
+      "fda_ndc_code": "76446-007"
+    },
+    {
+      "id": "601",
+      "drug_company": "Chattem, Inc.",
+      "drug_name": "Icy Hot No Mess Vapor Cough Suppresant",
+      "fda_ndc_code": "41167-0094"
+    },
+    {
+      "id": "602",
+      "drug_company": "Apothecary Shop Wholesale Inc.",
+      "drug_name": "Fluconazole",
+      "fda_ndc_code": "42852-003"
+    },
+    {
+      "id": "603",
+      "drug_company": "H E B",
+      "drug_name": "ORCHID BY H E B",
+      "fda_ndc_code": "37808-405"
+    },
+    {
+      "id": "604",
+      "drug_company": "Mallinckrodt, Inc.",
+      "drug_name": "TOFRANIL-PM",
+      "fda_ndc_code": "0406-9923"
+    },
+    {
+      "id": "605",
+      "drug_company": "Genesis Pharmaceutical, Inc.",
+      "drug_name": "Glytone Acne Back",
+      "fda_ndc_code": "64760-213"
+    },
+    {
+      "id": "606",
+      "drug_company": "Sunmark",
+      "drug_name": "Sunmark Loratadine ODT",
+      "fda_ndc_code": "49348-929"
+    },
+    {
+      "id": "607",
+      "drug_company": "Merck Sharp & Dohme Corp.",
+      "drug_name": "INTRON A",
+      "fda_ndc_code": "0085-0539"
+    },
+    {
+      "id": "608",
+      "drug_company": "Liberty Pharmaceuticals, Inc.",
+      "drug_name": "Lisinopril",
+      "fda_ndc_code": "0440-7674"
+    },
+    {
+      "id": "609",
+      "drug_company": "Forest Laboratories, Inc.",
+      "drug_name": "Teflaro",
+      "fda_ndc_code": "0456-0400"
+    },
+    {
+      "id": "610",
+      "drug_company": "State of Florida DOH Central Pharmacy",
+      "drug_name": "verapamil hydrochloride",
+      "fda_ndc_code": "53808-0936"
+    },
+    {
+      "id": "611",
+      "drug_company": "Stephen L. LaFrance Pharmacy, Inc.",
+      "drug_name": "Menstrual Relief",
+      "fda_ndc_code": "15127-938"
+    },
+    {
+      "id": "612",
+      "drug_company": "Preferred Pharmaceuticals, Inc",
+      "drug_name": "Tretinoin",
+      "fda_ndc_code": "68788-9833"
+    },
+    {
+      "id": "613",
+      "drug_company": "Target Corporation",
+      "drug_name": "up and up adult cough and cold",
+      "fda_ndc_code": "11673-516"
+    },
+    {
+      "id": "614",
+      "drug_company": "Liddell Laboratories, Inc.",
+      "drug_name": "Teething",
+      "fda_ndc_code": "50845-0122"
+    },
+    {
+      "id": "615",
+      "drug_company": "Primus Pharmaceuticals",
+      "drug_name": "Alcortin",
+      "fda_ndc_code": "68040-702"
+    },
+    {
+      "id": "616",
+      "drug_company": "Aurobindo Pharma Limited",
+      "drug_name": "Clopidogrel",
+      "fda_ndc_code": "65862-357"
+    },
+    {
+      "id": "617",
+      "drug_company": "Daiichi Sankyo Pharma Development",
+      "drug_name": "Evoxac",
+      "fda_ndc_code": "63395-201"
+    },
+    {
+      "id": "618",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Lipitor",
+      "fda_ndc_code": "63629-1447"
+    },
+    {
+      "id": "619",
+      "drug_company": "Bedford Laboratories",
+      "drug_name": "Fluconazole",
+      "fda_ndc_code": "55390-046"
+    },
+    {
+      "id": "620",
+      "drug_company": "American Regent, Inc.",
+      "drug_name": "Methylene Blue",
+      "fda_ndc_code": "0517-0372"
+    },
+    {
+      "id": "621",
+      "drug_company": "Mylan Institutional Inc.",
+      "drug_name": "Levothyroxine Sodium",
+      "fda_ndc_code": "51079-442"
+    },
+    {
+      "id": "622",
+      "drug_company": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "drug_name": "Dulcolax",
+      "fda_ndc_code": "0597-0012"
+    },
+    {
+      "id": "623",
+      "drug_company": "Pharmacia and Upjohn Company",
+      "drug_name": "Hemabate",
+      "fda_ndc_code": "0009-0856"
+    },
+    {
+      "id": "624",
+      "drug_company": "Teva Pharmaceuticals USA Inc",
+      "drug_name": "Carbidopa and Levodopa",
+      "fda_ndc_code": "0093-0292"
+    },
+    {
+      "id": "625",
+      "drug_company": "Precision Dose Inc.",
+      "drug_name": "Valproic Acid",
+      "fda_ndc_code": "68094-193"
+    },
+    {
+      "id": "626",
+      "drug_company": "Herbalife International of America",
+      "drug_name": "Radiant C UVA/UVB Sunscreen",
+      "fda_ndc_code": "51785-445"
+    },
+    {
+      "id": "627",
+      "drug_company": "CVS PHARMACY",
+      "drug_name": "CVS PHARMACY",
+      "fda_ndc_code": "59779-428"
+    },
+    {
+      "id": "628",
+      "drug_company": "Zep Inc.",
+      "drug_name": "Zep Provisions Pot and Pan Premium FF",
+      "fda_ndc_code": "66949-607"
+    },
+    {
+      "id": "629",
+      "drug_company": "QINGHAI ZANGYUANTANG BIO-TECH CO LTD",
+      "drug_name": "ZANG QI",
+      "fda_ndc_code": "51673-001"
+    },
+    {
+      "id": "630",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "TOPIRAMATE",
+      "fda_ndc_code": "35356-470"
+    },
+    {
+      "id": "631",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "Amitriptyline Hydrochloride",
+      "fda_ndc_code": "35356-743"
+    },
+    {
+      "id": "632",
+      "drug_company": "Aaron Industries Inc (SC)",
+      "drug_name": "Hydrogen Peroxide",
+      "fda_ndc_code": "49580-0014"
+    },
+    {
+      "id": "633",
+      "drug_company": "Ranbaxy Pharmaceuticals Inc.",
+      "drug_name": "Fosinopril Sodium and Hydrochlorothiazide",
+      "fda_ndc_code": "63304-403"
+    },
+    {
+      "id": "634",
+      "drug_company": "H E B",
+      "drug_name": "Advanced Antiseptic Citrus",
+      "fda_ndc_code": "37808-210"
+    },
+    {
+      "id": "635",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Glipizide",
+      "fda_ndc_code": "0781-1452"
+    },
+    {
+      "id": "636",
+      "drug_company": "Paramesh Banerji Life Sciences LLC",
+      "drug_name": "Bejinj 40 (Number 8)",
+      "fda_ndc_code": "69152-0008"
+    },
+    {
+      "id": "637",
+      "drug_company": "Bare Escentuals Beauty Inc.",
+      "drug_name": "Ready Foundation",
+      "fda_ndc_code": "98132-173"
+    },
+    {
+      "id": "638",
+      "drug_company": "Coty US LLC",
+      "drug_name": "Sally Hansen",
+      "fda_ndc_code": "66184-151"
+    },
+    {
+      "id": "639",
+      "drug_company": "Praxair Distribution Southeast LLC",
+      "drug_name": "Helium Oxygen Nitrogen mixture",
+      "fda_ndc_code": "49972-010"
+    },
+    {
+      "id": "640",
+      "drug_company": "Pac-Dent International, Inc.",
+      "drug_name": "Pac-Dent Top Gel",
+      "fda_ndc_code": "68983-004"
+    },
+    {
+      "id": "641",
+      "drug_company": "Aidarex Pharmaceuticals LLC",
+      "drug_name": "LISINOPRIL AND HYDROCHLOROTHIAZIDE",
+      "fda_ndc_code": "33261-728"
+    },
+    {
+      "id": "642",
+      "drug_company": "McKesson",
+      "drug_name": "Sunmark",
+      "fda_ndc_code": "49348-636"
+    },
+    {
+      "id": "643",
+      "drug_company": "SHISEIDO CO., LTD.",
+      "drug_name": "CLE DE PEAU BEAUTE REFINING FLUID FOUNDATION",
+      "fda_ndc_code": "52685-465"
+    },
+    {
+      "id": "644",
+      "drug_company": "Uriel Pharmacy Inc.",
+      "drug_name": "Carbo Prunus comp. Special Order",
+      "fda_ndc_code": "48951-3169"
+    },
+    {
+      "id": "645",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Labetalol hydrochloride",
+      "fda_ndc_code": "68084-129"
+    },
+    {
+      "id": "646",
+      "drug_company": "The Mentholatum Company",
+      "drug_name": "Cold and Hot Medicated",
+      "fda_ndc_code": "10742-1117"
+    },
+    {
+      "id": "647",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Ketoprofen",
+      "fda_ndc_code": "0378-4070"
+    },
+    {
+      "id": "648",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Hydrocodone Bitartrate and Acetaminophen",
+      "fda_ndc_code": "55289-737"
+    },
+    {
+      "id": "649",
+      "drug_company": "Gemini Laboratories, LLC",
+      "drug_name": "Unithroid",
+      "fda_ndc_code": "60846-801"
+    },
+    {
+      "id": "650",
+      "drug_company": "APP Pharmaceuticals, LLC",
+      "drug_name": "CEFAZOLIN",
+      "fda_ndc_code": "63323-237"
+    },
+    {
+      "id": "651",
+      "drug_company": "DSHealthcare",
+      "drug_name": "Moist SURE",
+      "fda_ndc_code": "0699-5725"
+    },
+    {
+      "id": "652",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Olanzapine and Fluoxetine",
+      "fda_ndc_code": "0781-2193"
+    },
+    {
+      "id": "653",
+      "drug_company": "Newton Laboratories, Inc.",
+      "drug_name": "Prime of Life",
+      "fda_ndc_code": "55714-4624"
+    },
+    {
+      "id": "654",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "AMBROSIA PSILOSTACHYA POLLEN",
+      "fda_ndc_code": "0268-6752"
+    },
+    {
+      "id": "655",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Doxycycline",
+      "fda_ndc_code": "55154-5868"
+    },
+    {
+      "id": "656",
+      "drug_company": "Meijer Distribution Inc.",
+      "drug_name": "Meijer Baby Quick Relief Diaper Rash",
+      "fda_ndc_code": "41250-827"
+    },
+    {
+      "id": "657",
+      "drug_company": "Washington Homeopathic Products",
+      "drug_name": "Be gone Cuts and Scrapes",
+      "fda_ndc_code": "68428-719"
+    },
+    {
+      "id": "658",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Simvastatin",
+      "fda_ndc_code": "68084-514"
+    },
+    {
+      "id": "659",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "PROVIGIL",
+      "fda_ndc_code": "54868-4897"
+    },
+    {
+      "id": "660",
+      "drug_company": "Gen-Source Rx",
+      "drug_name": "Olanzapine",
+      "fda_ndc_code": "52343-042"
+    },
+    {
+      "id": "661",
+      "drug_company": "Janssen Cosmetics GmbH",
+      "drug_name": "Long Last Makeup 00",
+      "fda_ndc_code": "24653-800"
+    },
+    {
+      "id": "662",
+      "drug_company": "Bioelements Inc",
+      "drug_name": "Sun Diffusing Protector",
+      "fda_ndc_code": "49825-120"
+    },
+    {
+      "id": "663",
+      "drug_company": "Torrent Pharmaceuticals Limited",
+      "drug_name": "Venlafaxine Hydrochloride",
+      "fda_ndc_code": "13668-020"
+    },
+    {
+      "id": "664",
+      "drug_company": "BrandStorm HBC",
+      "drug_name": "Natrum Muriaticum",
+      "fda_ndc_code": "76472-1154"
+    },
+    {
+      "id": "665",
+      "drug_company": "Ventura Corporation LTD",
+      "drug_name": "ESIKA Extreme Moisturizing SPF 16",
+      "fda_ndc_code": "13537-296"
+    },
+    {
+      "id": "666",
+      "drug_company": "Wayne Concept Manufacturing Co Inc",
+      "drug_name": "Count Down",
+      "fda_ndc_code": "64495-2364"
+    },
+    {
+      "id": "667",
+      "drug_company": "Pharmalucence, Inc.",
+      "drug_name": "Kit for the Preparation of Technetium Tc99m Disofenin",
+      "fda_ndc_code": "45567-0475"
+    },
+    {
+      "id": "668",
+      "drug_company": "Aspirus Keweenaw Home Medical Equipment",
+      "drug_name": "Oxygen",
+      "fda_ndc_code": "65802-001"
+    },
+    {
+      "id": "669",
+      "drug_company": "Zep Inc.",
+      "drug_name": "Zep Tranquil Meadows",
+      "fda_ndc_code": "66949-947"
+    },
+    {
+      "id": "670",
+      "drug_company": "BioActive Nutritional, Inc.",
+      "drug_name": "Lymph",
+      "fda_ndc_code": "43857-0304"
+    },
+    {
+      "id": "671",
+      "drug_company": "Jiangsu Gold Worldworks Household Chemicals Co., Ltd.",
+      "drug_name": "Good to Go Hand Sanitizer",
+      "fda_ndc_code": "42086-101"
+    },
+    {
+      "id": "672",
+      "drug_company": "Ortho-McNeil Janssen Pharmaceuticals, Inc.",
+      "drug_name": "Retin-A",
+      "fda_ndc_code": "0062-0165"
+    },
+    {
+      "id": "673",
+      "drug_company": "McNeil Consumer Healthcare Div. McNeil-PPC, Inc",
+      "drug_name": "Sudafed 12 Hour",
+      "fda_ndc_code": "50580-670"
+    },
+    {
+      "id": "674",
+      "drug_company": "Walmart stores Inc",
+      "drug_name": "Equate Ibuprofen",
+      "fda_ndc_code": "49035-133"
+    },
+    {
+      "id": "675",
+      "drug_company": "Geritrex Corp.",
+      "drug_name": "Asper-Flex",
+      "fda_ndc_code": "54162-010"
+    },
+    {
+      "id": "676",
+      "drug_company": "Sanum Kehlbeck GmbH & Co. KG",
+      "drug_name": "Pleo Sancom",
+      "fda_ndc_code": "60681-3401"
+    },
+    {
+      "id": "677",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Immune Forte",
+      "fda_ndc_code": "57520-0120"
+    },
+    {
+      "id": "678",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Propylthiouracil",
+      "fda_ndc_code": "55154-7453"
+    },
+    {
+      "id": "679",
+      "drug_company": "H E B",
+      "drug_name": "ibuprofen",
+      "fda_ndc_code": "37808-057"
+    },
+    {
+      "id": "680",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Isosorbide Dinitrate",
+      "fda_ndc_code": "68084-551"
+    },
+    {
+      "id": "681",
+      "drug_company": "Bicon Pharmaceutical Inc.",
+      "drug_name": "Folic Acid",
+      "fda_ndc_code": "24160-001"
+    },
+    {
+      "id": "682",
+      "drug_company": "Ventura International LTD",
+      "drug_name": "LBEL",
+      "fda_ndc_code": "13537-089"
+    },
+    {
+      "id": "683",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Prednisone",
+      "fda_ndc_code": "52125-255"
+    },
+    {
+      "id": "684",
+      "drug_company": "Kroger Company",
+      "drug_name": "tussin dm",
+      "fda_ndc_code": "30142-578"
+    },
+    {
+      "id": "685",
+      "drug_company": "Coty US LLC",
+      "drug_name": "Sally Hansen Dry Chapped Hand Creme",
+      "fda_ndc_code": "66184-150"
+    },
+    {
+      "id": "686",
+      "drug_company": "Kosan Kozmetik Sanayi ve Ticaret A.S.",
+      "drug_name": "flormar PERFECT COVERAGE FOUNDATION SUNSCREEN BROAD SPECTRUM SPF 15 104 Vanille Eclat",
+      "fda_ndc_code": "61722-083"
+    },
+    {
+      "id": "687",
+      "drug_company": "JELMA PHILIPPINES INC",
+      "drug_name": "WHITE FLOWER ANALGESIC BALM FLORAL SCENTED",
+      "fda_ndc_code": "51681-0011"
+    },
+    {
+      "id": "688",
+      "drug_company": "Ventura International LTD.",
+      "drug_name": "LBEL COULEUR LUXE AMPLIFIER XP",
+      "fda_ndc_code": "14783-327"
+    },
+    {
+      "id": "689",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "SudoGest",
+      "fda_ndc_code": "0904-5351"
+    },
+    {
+      "id": "690",
+      "drug_company": "American Health Packaging",
+      "drug_name": "Oxycodone Hydrochloride",
+      "fda_ndc_code": "68084-184"
+    },
+    {
+      "id": "691",
+      "drug_company": "General Injectables & Vaccines, Inc",
+      "drug_name": "Xylocaine",
+      "fda_ndc_code": "52584-481"
+    },
+    {
+      "id": "692",
+      "drug_company": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "drug_name": "Jardiance",
+      "fda_ndc_code": "0597-0153"
+    },
+    {
+      "id": "693",
+      "drug_company": "MIZON CO., LTD.",
+      "drug_name": "ECO 10 Mineral Sun Pro Puff type",
+      "fda_ndc_code": "57718-040"
+    },
+    {
+      "id": "694",
+      "drug_company": "Preferred Pharmaceuticals,Inc.",
+      "drug_name": "Bupropion Hydrochloride",
+      "fda_ndc_code": "68788-9781"
+    },
+    {
+      "id": "695",
+      "drug_company": "Jubilant HollisterStier LLC",
+      "drug_name": "Molds - Mold Mix 10",
+      "fda_ndc_code": "65044-5137"
+    },
+    {
+      "id": "696",
+      "drug_company": "Henry Schein Inc.",
+      "drug_name": "Isopropyl Rubbing Alcohol",
+      "fda_ndc_code": "0404-0002"
+    },
+    {
+      "id": "697",
+      "drug_company": "Walgreen Company",
+      "drug_name": "Stop Lice Complete Lice Treatment",
+      "fda_ndc_code": "0363-0173"
+    },
+    {
+      "id": "698",
+      "drug_company": "Deseret Biologicals, Inc.",
+      "drug_name": "HA2CG EVOLUTION",
+      "fda_ndc_code": "43742-0365"
+    },
+    {
+      "id": "699",
+      "drug_company": "A-S Medication Solutions LLC",
+      "drug_name": "Triazolam",
+      "fda_ndc_code": "54569-3966"
+    },
+    {
+      "id": "700",
+      "drug_company": "Corepharma LLC.",
+      "drug_name": "BENZTROPINE MESYLATE",
+      "fda_ndc_code": "64720-145"
+    },
+    {
+      "id": "701",
+      "drug_company": "Western Family Foods Inc",
+      "drug_name": "acetaminophen",
+      "fda_ndc_code": "55312-917"
+    },
+    {
+      "id": "702",
+      "drug_company": "RunGuards LLC",
+      "drug_name": "Run Guard Sensitive",
+      "fda_ndc_code": "24474-002"
+    },
+    {
+      "id": "703",
+      "drug_company": "AR Scientific, Inc.",
+      "drug_name": "FIBRICOR",
+      "fda_ndc_code": "13310-102"
+    },
+    {
+      "id": "704",
+      "drug_company": "Xiamen Anna Global Co., Ltd",
+      "drug_name": "Pier 1 Imports Cool Watermelon Anti-bacterial Hand Wash",
+      "fda_ndc_code": "49981-012"
+    },
+    {
+      "id": "705",
+      "drug_company": "Sancilio & Company Inc.",
+      "drug_name": "MVC-Fluoride",
+      "fda_ndc_code": "44946-1020"
+    },
+    {
+      "id": "706",
+      "drug_company": "SJ Creations, Inc.",
+      "drug_name": "Country Apple Antibacterial Foaming Hand Wash",
+      "fda_ndc_code": "43269-726"
+    },
+    {
+      "id": "707",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "MELALEUCA QUINQUENERVIA POLLEN",
+      "fda_ndc_code": "0268-1274"
+    },
+    {
+      "id": "708",
+      "drug_company": "Uni Bio-Tech Inc",
+      "drug_name": "Mirapharm-22",
+      "fda_ndc_code": "58912-2001"
+    },
+    {
+      "id": "709",
+      "drug_company": "Myo-Breathe",
+      "drug_name": "Myo-Breathe",
+      "fda_ndc_code": "41391-119"
+    },
+    {
+      "id": "710",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Chlorthalidone",
+      "fda_ndc_code": "21695-671"
+    },
+    {
+      "id": "711",
+      "drug_company": "Richmond Division of Wyeth",
+      "drug_name": "ROBITUSSIN PEAK COLD MAXIMUM STRENGTH COUGH PLUS CHEST CONGESTION DM",
+      "fda_ndc_code": "0031-8738"
+    },
+    {
+      "id": "712",
+      "drug_company": "Parfums Christian Dior",
+      "drug_name": "DiorSkin Nude 012 Porcelain",
+      "fda_ndc_code": "61957-1016"
+    },
+    {
+      "id": "713",
+      "drug_company": "Carilion Materials Management",
+      "drug_name": "Lithium Carbonate",
+      "fda_ndc_code": "68151-0245"
+    },
+    {
+      "id": "714",
+      "drug_company": "McNeil Consumer Pharmaceuticals Co.",
+      "drug_name": "Pepcid AC",
+      "fda_ndc_code": "16837-854"
+    },
+    {
+      "id": "715",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Nifedipine",
+      "fda_ndc_code": "52125-444"
+    },
+    {
+      "id": "716",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Dexamethasone Sodium Phosphate",
+      "fda_ndc_code": "55154-9371"
+    },
+    {
+      "id": "717",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Horse Hair",
+      "fda_ndc_code": "49288-0256"
+    },
+    {
+      "id": "718",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Montelukast Sodium",
+      "fda_ndc_code": "55154-4794"
+    },
+    {
+      "id": "719",
+      "drug_company": "Lake Erie Medical DBA Quality Care Products LLC",
+      "drug_name": "Omeprazole",
+      "fda_ndc_code": "49999-611"
+    },
+    {
+      "id": "720",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Burr Oak",
+      "fda_ndc_code": "36987-2833"
+    },
+    {
+      "id": "721",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Lamotrigine",
+      "fda_ndc_code": "21695-227"
+    },
+    {
+      "id": "722",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Furosemide",
+      "fda_ndc_code": "0378-0208"
+    },
+    {
+      "id": "723",
+      "drug_company": "Home Sweet Homeopathics",
+      "drug_name": "Asthma",
+      "fda_ndc_code": "59667-0089"
+    },
+    {
+      "id": "724",
+      "drug_company": "Wockhardt Limited",
+      "drug_name": "Bupropion Hydrochloride",
+      "fda_ndc_code": "55648-101"
+    },
+    {
+      "id": "725",
+      "drug_company": "SKINFOOD CO., LTD.",
+      "drug_name": "GOOD AFTERNOON BERRY BERRY TEA BB",
+      "fda_ndc_code": "76214-045"
+    },
+    {
+      "id": "726",
+      "drug_company": "Natural Creations, Inc.",
+      "drug_name": "SCIATICA HP",
+      "fda_ndc_code": "43406-0042"
+    },
+    {
+      "id": "727",
+      "drug_company": "Kinray, Inc.",
+      "drug_name": "Preferred Plus Hemorrhoid",
+      "fda_ndc_code": "61715-094"
+    },
+    {
+      "id": "728",
+      "drug_company": "ALL NATURAL DYNAMICS",
+      "drug_name": "OBAO",
+      "fda_ndc_code": "51769-105"
+    },
+    {
+      "id": "729",
+      "drug_company": "Zhejiang Huahai Pharmaceutical Co., Ltd.",
+      "drug_name": "Ropinirole Hydrochloride",
+      "fda_ndc_code": "64220-423"
+    },
+    {
+      "id": "730",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "levofloxacin",
+      "fda_ndc_code": "63629-4843"
+    },
+    {
+      "id": "731",
+      "drug_company": "AvPAK",
+      "drug_name": "Spironolactone",
+      "fda_ndc_code": "50268-726"
+    },
+    {
+      "id": "732",
+      "drug_company": "Upsher-Smith Laboratories, Inc.",
+      "drug_name": "QUDEXY",
+      "fda_ndc_code": "0245-1073"
+    },
+    {
+      "id": "733",
+      "drug_company": "SHISEIDO CO., LTD.",
+      "drug_name": "SHISEIDO THE MAKEUP FOUNDATION",
+      "fda_ndc_code": "52685-431"
+    },
+    {
+      "id": "734",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Flurbiprofen Sodium",
+      "fda_ndc_code": "21695-615"
+    },
+    {
+      "id": "735",
+      "drug_company": "Actavis Pharma, Inc.",
+      "drug_name": "levalbuterol hydrochloride",
+      "fda_ndc_code": "0591-2738"
+    },
+    {
+      "id": "736",
+      "drug_company": "Mylan Institutional Inc.",
+      "drug_name": "Glyburide",
+      "fda_ndc_code": "51079-873"
+    },
+    {
+      "id": "737",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Hydrocodone Bitartrate and Acetaminophen",
+      "fda_ndc_code": "55289-737"
+    },
+    {
+      "id": "738",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Arnica Plus",
+      "fda_ndc_code": "57520-0630"
+    },
+    {
+      "id": "739",
+      "drug_company": "CVS Pharmacy",
+      "drug_name": "CVS Daily Acne Clearing Scrub",
+      "fda_ndc_code": "59779-250"
+    },
+    {
+      "id": "740",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "Verapamil Hydrochloride",
+      "fda_ndc_code": "58118-0345"
+    },
+    {
+      "id": "741",
+      "drug_company": "Novartis Consumer Health, Inc.",
+      "drug_name": "Theraflu",
+      "fda_ndc_code": "0067-6395"
+    },
+    {
+      "id": "742",
+      "drug_company": "Avaria Health & Beauty Corp",
+      "drug_name": "Pain Relief Rub",
+      "fda_ndc_code": "43493-0001"
+    },
+    {
+      "id": "743",
+      "drug_company": "sanofi-aventis U.S. LLC",
+      "drug_name": "Ambien",
+      "fda_ndc_code": "0024-5401"
+    },
+    {
+      "id": "744",
+      "drug_company": "O.P. Products, Inc.",
+      "drug_name": "Patricks Sunscreen",
+      "fda_ndc_code": "40061-990"
+    },
+    {
+      "id": "745",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Diphenhydramine HCl",
+      "fda_ndc_code": "55154-5482"
+    },
+    {
+      "id": "746",
+      "drug_company": "Dispensing Solutions, Inc.",
+      "drug_name": "OXYCODONE AND ACETAMINOPHEN",
+      "fda_ndc_code": "66336-147"
+    },
+    {
+      "id": "747",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Rabbitbush",
+      "fda_ndc_code": "36987-3342"
+    },
+    {
+      "id": "748",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Amlodipine and Atorvastatin",
+      "fda_ndc_code": "0378-4513"
+    },
+    {
+      "id": "749",
+      "drug_company": "L'Oreal USA Products Inc",
+      "drug_name": "LOreal Paris Visible lift Medium Deep CC Broad Spectrum SPF 20",
+      "fda_ndc_code": "49967-611"
+    },
+    {
+      "id": "750",
+      "drug_company": "Virtus Pharmaceuticals",
+      "drug_name": "L-Methylfolate Calcium",
+      "fda_ndc_code": "76439-205"
+    },
+    {
+      "id": "751",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Estradiol",
+      "fda_ndc_code": "55289-603"
+    },
+    {
+      "id": "752",
+      "drug_company": "Allure Labs, Inc.",
+      "drug_name": "No Foundation SPF 30",
+      "fda_ndc_code": "62742-4048"
+    },
+    {
+      "id": "753",
+      "drug_company": "Exelan Pharmaceuticals Inc.",
+      "drug_name": "Nabumetone",
+      "fda_ndc_code": "76282-258"
+    },
+    {
+      "id": "754",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Gemfibrozil",
+      "fda_ndc_code": "0615-3559"
+    },
+    {
+      "id": "755",
+      "drug_company": "DIRECT RX",
+      "drug_name": "TRAZODONE HYDROCHLORIDE",
+      "fda_ndc_code": "61919-232"
+    },
+    {
+      "id": "756",
+      "drug_company": "Carilion Materials Management",
+      "drug_name": "Dimenhydrinate",
+      "fda_ndc_code": "68151-1712"
+    },
+    {
+      "id": "757",
+      "drug_company": "E. Fougera & Co. a division of Fougera Pharmaceuticals Inc.",
+      "drug_name": "Fluocinolone Acetonide",
+      "fda_ndc_code": "0168-0058"
+    },
+    {
+      "id": "758",
+      "drug_company": "Claris Lifesciences Inc.",
+      "drug_name": "Levofloxacin",
+      "fda_ndc_code": "36000-048"
+    },
+    {
+      "id": "759",
+      "drug_company": "Dolgencorp Inc",
+      "drug_name": "DG Health Triple Antibiotic",
+      "fda_ndc_code": "55910-067"
+    },
+    {
+      "id": "760",
+      "drug_company": "Melaleuca Inc.",
+      "drug_name": "Sei Bella Age-Defying Liquid Foundation",
+      "fda_ndc_code": "54473-234"
+    },
+    {
+      "id": "761",
+      "drug_company": "Shanghai Aquagel Bio-polymer Co., Ltd",
+      "drug_name": "Coralite Extra Strength Menthol Pain Relief Sleeve - KNEE",
+      "fda_ndc_code": "52755-100"
+    },
+    {
+      "id": "762",
+      "drug_company": "Hospira, Inc.",
+      "drug_name": "Ampicillin and Sulbactam",
+      "fda_ndc_code": "0409-2988"
+    },
+    {
+      "id": "763",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Valsartan and Hydrochlorothiazide",
+      "fda_ndc_code": "63629-4805"
+    },
+    {
+      "id": "764",
+      "drug_company": "Shopko Stores Operating Co",
+      "drug_name": "70%",
+      "fda_ndc_code": "37012-810"
+    },
+    {
+      "id": "765",
+      "drug_company": "Target Corporation",
+      "drug_name": "Tension Headache Relief",
+      "fda_ndc_code": "11673-787"
+    },
+    {
+      "id": "766",
+      "drug_company": "Premier Value",
+      "drug_name": "Premier Value Chest Congestion Relief",
+      "fda_ndc_code": "68016-019"
+    },
+    {
+      "id": "767",
+      "drug_company": "Innocutis Holdings LLC",
+      "drug_name": "Aclaro PD",
+      "fda_ndc_code": "68712-015"
+    },
+    {
+      "id": "768",
+      "drug_company": "Cobalt Laboratories",
+      "drug_name": "Risperidone",
+      "fda_ndc_code": "16252-561"
+    },
+    {
+      "id": "769",
+      "drug_company": "H E B",
+      "drug_name": "Pain Relief",
+      "fda_ndc_code": "37808-980"
+    },
+    {
+      "id": "770",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Washington/Oregon Coastal Tree Mixture",
+      "fda_ndc_code": "49288-0588"
+    },
+    {
+      "id": "771",
+      "drug_company": "Washington Homeopathic Products",
+      "drug_name": "Antimonium Tart Kit Refill",
+      "fda_ndc_code": "68428-079"
+    },
+    {
+      "id": "772",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Furosemide",
+      "fda_ndc_code": "0615-0446"
+    },
+    {
+      "id": "773",
+      "drug_company": "Topco Associates LLC",
+      "drug_name": "TopCare All Day Allergy",
+      "fda_ndc_code": "36800-458"
+    },
+    {
+      "id": "774",
+      "drug_company": "Major Pharmaceuticals",
+      "drug_name": "Ibuprofen",
+      "fda_ndc_code": "0904-5854"
+    },
+    {
+      "id": "775",
+      "drug_company": "Professional Disposables International, Inc.",
+      "drug_name": "Sani Professional Brand Sani-HandsInstant Hand Sani",
+      "fda_ndc_code": "10819-5812"
+    },
+    {
+      "id": "776",
+      "drug_company": "Sun Pharmaceutical Industries Limited",
+      "drug_name": "Risperidone",
+      "fda_ndc_code": "62756-702"
+    },
+    {
+      "id": "777",
+      "drug_company": "Sun & Skin Care Research, LLC",
+      "drug_name": "Bull Frog Water Armor Sport Quik 50",
+      "fda_ndc_code": "62802-653"
+    },
+    {
+      "id": "778",
+      "drug_company": "Contract Pharmacal Corp",
+      "drug_name": "Pseudoephedrine",
+      "fda_ndc_code": "10267-1215"
+    },
+    {
+      "id": "779",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "TriNessa",
+      "fda_ndc_code": "54868-5826"
+    },
+    {
+      "id": "780",
+      "drug_company": "Susanne Lang Fragrance Inc.",
+      "drug_name": "Moisturizing Hand Sanitizer",
+      "fda_ndc_code": "47202-1143"
+    },
+    {
+      "id": "781",
+      "drug_company": "MineralHouse Corporation",
+      "drug_name": "DR DEEP SKINTONER",
+      "fda_ndc_code": "76015-200"
+    },
+    {
+      "id": "782",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Estradiol",
+      "fda_ndc_code": "54868-5009"
+    },
+    {
+      "id": "783",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Sucralfate",
+      "fda_ndc_code": "55154-4057"
+    },
+    {
+      "id": "784",
+      "drug_company": "Supervalu Inc",
+      "drug_name": "equaline antacid",
+      "fda_ndc_code": "41163-588"
+    },
+    {
+      "id": "785",
+      "drug_company": "Family Dollar Services Inc.",
+      "drug_name": "Family Dollar Antiseptic Mouth Rinse Blue Mint",
+      "fda_ndc_code": "55319-130"
+    },
+    {
+      "id": "786",
+      "drug_company": "3M ESPE Dental Products",
+      "drug_name": "OMNI",
+      "fda_ndc_code": "48878-4041"
+    },
+    {
+      "id": "787",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Naloxone Hydrochloride",
+      "fda_ndc_code": "54868-6259"
+    },
+    {
+      "id": "788",
+      "drug_company": "Filo America",
+      "drug_name": "Amber Mouth Rinse",
+      "fda_ndc_code": "50438-303"
+    },
+    {
+      "id": "789",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Rivastigmine Tartrate",
+      "fda_ndc_code": "0781-2615"
+    },
+    {
+      "id": "790",
+      "drug_company": "Fullerton Welding Supply",
+      "drug_name": "Nitrous Oxide",
+      "fda_ndc_code": "42751-1070"
+    },
+    {
+      "id": "791",
+      "drug_company": "Caraco Pharmaceutical Laboratories, Ltd.",
+      "drug_name": "HydrOXYzine hydrochloride",
+      "fda_ndc_code": "57664-112"
+    },
+    {
+      "id": "792",
+      "drug_company": "Dispensing Solutions, Inc.",
+      "drug_name": "Olanzapine",
+      "fda_ndc_code": "68258-7095"
+    },
+    {
+      "id": "793",
+      "drug_company": "Enchante Accessories",
+      "drug_name": "Cranberry Vanilla Scented Antibacterial Hand Sanitizer",
+      "fda_ndc_code": "50563-200"
+    },
+    {
+      "id": "794",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Cefazolin",
+      "fda_ndc_code": "55154-3184"
+    },
+    {
+      "id": "795",
+      "drug_company": "Feelgood Health",
+      "drug_name": "Scab Ease Itch Relief",
+      "fda_ndc_code": "68647-177"
+    },
+    {
+      "id": "796",
+      "drug_company": "FALCON Pharmaceuticals, Ltd.",
+      "drug_name": "Timolol GFS",
+      "fda_ndc_code": "61314-225"
+    },
+    {
+      "id": "797",
+      "drug_company": "Natural Creations, Inc.",
+      "drug_name": "MOTION SICKNESS HP",
+      "fda_ndc_code": "43406-0099"
+    },
+    {
+      "id": "798",
+      "drug_company": "Unit Dose Services",
+      "drug_name": "Fluoxetine",
+      "fda_ndc_code": "50436-0922"
+    },
+    {
+      "id": "799",
+      "drug_company": "Wal-Mart Stores Inc",
+      "drug_name": "Childrens Allergy Relief",
+      "fda_ndc_code": "49035-578"
+    },
+    {
+      "id": "800",
+      "drug_company": "AvPAK",
+      "drug_name": "Metformin Hydrochloride",
+      "fda_ndc_code": "50268-531"
+    },
+    {
+      "id": "801",
+      "drug_company": "AvPAK",
+      "drug_name": "MIDODRINE HYDROCHLORIDE",
+      "fda_ndc_code": "50268-565"
+    },
+    {
+      "id": "802",
+      "drug_company": "Apotheca Company",
+      "drug_name": "Sciatica",
+      "fda_ndc_code": "57520-0544"
+    },
+    {
+      "id": "803",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Hydrochlorothiazide",
+      "fda_ndc_code": "21695-538"
+    },
+    {
+      "id": "804",
+      "drug_company": "The Wellness Center for Research and Education, Inc.",
+      "drug_name": "MBM 10 Stomach",
+      "fda_ndc_code": "50181-0011"
+    },
+    {
+      "id": "805",
+      "drug_company": "West-ward Pharmaceutical Corp",
+      "drug_name": "Trihexyphenidyl Hydrochloride",
+      "fda_ndc_code": "0143-1763"
+    },
+    {
+      "id": "806",
+      "drug_company": "Par Pharmaceutical Inc.",
+      "drug_name": "Morphine Sulfate",
+      "fda_ndc_code": "49884-835"
+    },
+    {
+      "id": "807",
+      "drug_company": "Rejoice International, Inc.",
+      "drug_name": "Instant Hand Sanitizer",
+      "fda_ndc_code": "57337-018"
+    },
+    {
+      "id": "808",
+      "drug_company": "Dynarex Corporation",
+      "drug_name": "Alcohol",
+      "fda_ndc_code": "67777-300"
+    },
+    {
+      "id": "809",
+      "drug_company": "Energique, Inc.",
+      "drug_name": "Body Balance",
+      "fda_ndc_code": "44911-0110"
+    },
+    {
+      "id": "810",
+      "drug_company": "NATURE REPUBLIC CO., LTD.",
+      "drug_name": "TRUFFLE EX WRINKLE EMULSION",
+      "fda_ndc_code": "51346-060"
+    },
+    {
+      "id": "811",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Levothroid",
+      "fda_ndc_code": "54868-5312"
+    },
+    {
+      "id": "812",
+      "drug_company": "AMI Cosmetic Co.,Ltd.",
+      "drug_name": "COLLAGEN RESURGENCE MASK",
+      "fda_ndc_code": "59535-4301"
+    },
+    {
+      "id": "813",
+      "drug_company": "SHISEIDO AMERICAS CORPORATION",
+      "drug_name": "SHISEIDO SHEER AND PERFECT FOUNDATION",
+      "fda_ndc_code": "58411-118"
+    },
+    {
+      "id": "814",
+      "drug_company": "Personal Care Products, LLC",
+      "drug_name": "Personal Care Antibacterial Hand",
+      "fda_ndc_code": "29500-9038"
+    },
+    {
+      "id": "815",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Cozaar",
+      "fda_ndc_code": "54868-2335"
+    },
+    {
+      "id": "816",
+      "drug_company": "Baxter Healthcare Corporation",
+      "drug_name": "Gentamicin Sulfate in Sodium Chloride",
+      "fda_ndc_code": "0338-0511"
+    },
+    {
+      "id": "817",
+      "drug_company": "Susanne Lang Fragrance Inc.",
+      "drug_name": "Bite Beauty SPF 15 Sheer Balm",
+      "fda_ndc_code": "47202-1408"
+    },
+    {
+      "id": "818",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Naproxen",
+      "fda_ndc_code": "0615-3563"
+    },
+    {
+      "id": "819",
+      "drug_company": "Zydus Pharmaceuticals (USA) Inc.",
+      "drug_name": "Duloxetine",
+      "fda_ndc_code": "68382-386"
+    },
+    {
+      "id": "820",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "Halobetasol Propionate",
+      "fda_ndc_code": "51672-1322"
+    },
+    {
+      "id": "821",
+      "drug_company": "SHISEIDO AMERICA INC.",
+      "drug_name": "SHISEIDO SUNCARE EXTRA SMOOTH",
+      "fda_ndc_code": "52686-223"
+    },
+    {
+      "id": "822",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Calcitriol",
+      "fda_ndc_code": "55154-8281"
+    },
+    {
+      "id": "823",
+      "drug_company": "Publix Super Markets Inc",
+      "drug_name": "pain relief",
+      "fda_ndc_code": "56062-175"
+    },
+    {
+      "id": "824",
+      "drug_company": "PHARMAZEUTISCHE FABRIK DR. RECKEWEG & CO",
+      "drug_name": "DR. RECKEWEG R43 Herbamine",
+      "fda_ndc_code": "53346-1343"
+    },
+    {
+      "id": "825",
+      "drug_company": "Endo Pharmaceuticals Solutions Inc.",
+      "drug_name": "Valstar",
+      "fda_ndc_code": "67979-001"
+    },
+    {
+      "id": "826",
+      "drug_company": "Contract Pharmacy Services-PA",
+      "drug_name": "Doxepin Hydrochloride",
+      "fda_ndc_code": "67046-133"
+    },
+    {
+      "id": "827",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Russian Thistle",
+      "fda_ndc_code": "36987-3403"
+    },
+    {
+      "id": "828",
+      "drug_company": "NSE Products, Inc.",
+      "drug_name": "Moisture Restore Day Protective Mattefying Broad Spectrum SPF15 Combination to Oily",
+      "fda_ndc_code": "62839-0272"
+    },
+    {
+      "id": "829",
+      "drug_company": "Mission Pharmacal Company",
+      "drug_name": "CitraNatal Harmony 3.0",
+      "fda_ndc_code": "0178-0796"
+    },
+    {
+      "id": "830",
+      "drug_company": "Hospira Worldwide, Inc.",
+      "drug_name": "MULTI VITAMIN INFUSION",
+      "fda_ndc_code": "61703-423"
+    },
+    {
+      "id": "831",
+      "drug_company": "Sanofi Pasteur Inc.",
+      "drug_name": "IMOGAM RABIES-HT",
+      "fda_ndc_code": "49281-190"
+    },
+    {
+      "id": "832",
+      "drug_company": "WraSer LLC",
+      "drug_name": "Trezix",
+      "fda_ndc_code": "66992-340"
+    },
+    {
+      "id": "833",
+      "drug_company": "Bracco Diagnostics Inc",
+      "drug_name": "Isovue-M",
+      "fda_ndc_code": "0270-1412"
+    },
+    {
+      "id": "834",
+      "drug_company": "Salado Sales, Inc.",
+      "drug_name": "Sinus Congestion and Pain",
+      "fda_ndc_code": "57243-466"
+    },
+    {
+      "id": "835",
+      "drug_company": "Meditrend, Inc. DBA Progena Professional Formulations",
+      "drug_name": "Allergena Trees, Weeds and Grasses - Zone 6",
+      "fda_ndc_code": "62713-806"
+    },
+    {
+      "id": "836",
+      "drug_company": "Aspen Global Inc.",
+      "drug_name": "MYLERAN",
+      "fda_ndc_code": "76388-713"
+    },
+    {
+      "id": "837",
+      "drug_company": "Rite Aid Corporation",
+      "drug_name": "Rite Aid",
+      "fda_ndc_code": "11822-6101"
+    },
+    {
+      "id": "838",
+      "drug_company": "DOLGENCORP, LLC",
+      "drug_name": "Extra Strength Headache Relief",
+      "fda_ndc_code": "55910-159"
+    },
+    {
+      "id": "839",
+      "drug_company": "Procter and Gamble Manufacturing Company",
+      "drug_name": "Gillette Clinical Sport",
+      "fda_ndc_code": "37000-182"
+    },
+    {
+      "id": "840",
+      "drug_company": "PuraVation Pharmaceuticals Inc",
+      "drug_name": "STOOL SOFTENER DOCUSATE SODIUM 50 MG",
+      "fda_ndc_code": "76270-116"
+    },
+    {
+      "id": "841",
+      "drug_company": "Sun & Skin Care Research, LLC",
+      "drug_name": "NO-AD 45 Sunscreen",
+      "fda_ndc_code": "62802-218"
+    },
+    {
+      "id": "842",
+      "drug_company": "Dispensing Solutions, Inc.",
+      "drug_name": "Kaletra",
+      "fda_ndc_code": "68258-1972"
+    },
+    {
+      "id": "843",
+      "drug_company": "Apotex Corp.",
+      "drug_name": "IRBESARTAN",
+      "fda_ndc_code": "60505-3549"
+    },
+    {
+      "id": "844",
+      "drug_company": "Wakefern Food Corporation",
+      "drug_name": "ShopRite Childrens Acetaminophen",
+      "fda_ndc_code": "41190-105"
+    },
+    {
+      "id": "845",
+      "drug_company": "Bradford Soap Works, Inc.",
+      "drug_name": "MADINA AFRICAN BLACK SOAP",
+      "fda_ndc_code": "11118-1104"
+    },
+    {
+      "id": "846",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "BUDEPRION XL",
+      "fda_ndc_code": "0615-7560"
+    },
+    {
+      "id": "847",
+      "drug_company": "Gemini Pharmaceuticals, Inc. dba Plus Pharma",
+      "drug_name": "Plus Pharma",
+      "fda_ndc_code": "51645-703"
+    },
+    {
+      "id": "848",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Losartan Potassium",
+      "fda_ndc_code": "52125-407"
+    },
+    {
+      "id": "849",
+      "drug_company": "Allermed Laboratories, Inc.",
+      "drug_name": "Dandelion Pollen",
+      "fda_ndc_code": "49643-416"
+    },
+    {
+      "id": "850",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate and amphetamine sulfate",
+      "fda_ndc_code": "54868-5387"
+    },
+    {
+      "id": "851",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Oxybutynin Chloride",
+      "fda_ndc_code": "54868-5743"
+    },
+    {
+      "id": "852",
+      "drug_company": "International Medication Systems, Limited",
+      "drug_name": "Epinephrine",
+      "fda_ndc_code": "76329-9061"
+    },
+    {
+      "id": "853",
+      "drug_company": "AvKARE, Inc.",
+      "drug_name": "Tizanidine Hydrochloride",
+      "fda_ndc_code": "42291-811"
+    },
+    {
+      "id": "854",
+      "drug_company": "EMD Serono, Inc.",
+      "drug_name": "GONAL-F RFF",
+      "fda_ndc_code": "44087-9005"
+    },
+    {
+      "id": "855",
+      "drug_company": "Philosophy, Inc.",
+      "drug_name": "Keep the Peace",
+      "fda_ndc_code": "50184-1031"
+    },
+    {
+      "id": "856",
+      "drug_company": "Mylan Institutional Inc.",
+      "drug_name": "Leucovorin Calcium",
+      "fda_ndc_code": "51079-582"
+    },
+    {
+      "id": "857",
+      "drug_company": "Hannaford Brothers Company",
+      "drug_name": "tussin cough dm",
+      "fda_ndc_code": "41268-359"
+    },
+    {
+      "id": "858",
+      "drug_company": "Unit Dose Services",
+      "drug_name": "Omeprazole",
+      "fda_ndc_code": "50436-3127"
+    },
+    {
+      "id": "859",
+      "drug_company": "H-E-B",
+      "drug_name": "Risk True",
+      "fda_ndc_code": "37808-689"
+    },
+    {
+      "id": "860",
+      "drug_company": "Bayer HealthCare LLC, Consumer Care",
+      "drug_name": "Bayer",
+      "fda_ndc_code": "0280-2100"
+    },
+    {
+      "id": "861",
+      "drug_company": "Selgel Mexico, S.A. de C.V.",
+      "drug_name": "Cough and Cold",
+      "fda_ndc_code": "58596-001"
+    },
+    {
+      "id": "862",
+      "drug_company": "Torrent Pharmaceuticals Limited",
+      "drug_name": "Pioglitazone HCL and Metformin HCL",
+      "fda_ndc_code": "13668-281"
+    },
+    {
+      "id": "863",
+      "drug_company": "SHISEIDO AMERICAS CORPORATION",
+      "drug_name": "CLE DE PEAU BEAUTE FOUNDATION L",
+      "fda_ndc_code": "58411-148"
+    },
+    {
+      "id": "864",
+      "drug_company": "Duramed Pharmaceuticals Inc.",
+      "drug_name": "ENJUVIA",
+      "fda_ndc_code": "51285-406"
+    },
+    {
+      "id": "865",
+      "drug_company": "Allermed Laboratories, Inc.",
+      "drug_name": "Sandbur Ragweed Pollen",
+      "fda_ndc_code": "49643-353"
+    },
+    {
+      "id": "866",
+      "drug_company": "E. Fougera & Co. a division of Fougera Pharmaceuticals Inc.",
+      "drug_name": "desonide",
+      "fda_ndc_code": "0168-0309"
+    },
+    {
+      "id": "867",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Enoxaparin Sodium",
+      "fda_ndc_code": "0781-3122"
+    },
+    {
+      "id": "868",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "Clindamycin hydrochloride",
+      "fda_ndc_code": "54868-1857"
+    },
+    {
+      "id": "869",
+      "drug_company": "Allergy Laboratories, Inc.",
+      "drug_name": "PEAR",
+      "fda_ndc_code": "54575-434"
+    },
+    {
+      "id": "870",
+      "drug_company": "Nostrum Laboratories Inc.",
+      "drug_name": "Metformin Hydrochloride",
+      "fda_ndc_code": "29033-018"
+    },
+    {
+      "id": "871",
+      "drug_company": "NATURE REPUBLIC CO., LTD.",
+      "drug_name": "SNAYTOX ESSENCE BOOSTER",
+      "fda_ndc_code": "51346-137"
+    },
+    {
+      "id": "872",
+      "drug_company": "Neat Feat Products Limited",
+      "drug_name": "Foot Saver",
+      "fda_ndc_code": "50017-020"
+    },
+    {
+      "id": "873",
+      "drug_company": "Lake Erie Medical DBA Quality Care Products LLC",
+      "drug_name": "triple antibiotic",
+      "fda_ndc_code": "49999-154"
+    },
+    {
+      "id": "874",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Tacrolimus",
+      "fda_ndc_code": "55154-5430"
+    },
+    {
+      "id": "875",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "Alprazolam",
+      "fda_ndc_code": "42254-033"
+    },
+    {
+      "id": "876",
+      "drug_company": "Valu Merchandisers, Co.",
+      "drug_name": "Triple Antibiotic Plus Pain Relief",
+      "fda_ndc_code": "63941-315"
+    },
+    {
+      "id": "877",
+      "drug_company": "Topco Associates LLC",
+      "drug_name": "topcare day time nite time",
+      "fda_ndc_code": "36800-090"
+    },
+    {
+      "id": "878",
+      "drug_company": "Watson Laboratories, Inc.",
+      "drug_name": "Amlodipine besylate and benazepril hydrochloride",
+      "fda_ndc_code": "0591-3758"
+    },
+    {
+      "id": "879",
+      "drug_company": "Valu Merchandisers Company",
+      "drug_name": "Best Choice Childrens Loratadine",
+      "fda_ndc_code": "63941-085"
+    },
+    {
+      "id": "880",
+      "drug_company": "Western Family Foods Inc",
+      "drug_name": "antacid",
+      "fda_ndc_code": "55312-851"
+    },
+    {
+      "id": "881",
+      "drug_company": "Suneva Medical, Inc.",
+      "drug_name": "Refissa",
+      "fda_ndc_code": "50224-002"
+    },
+    {
+      "id": "882",
+      "drug_company": "RAPTOR THERAPEUTICS INC.",
+      "drug_name": "PROCYSBI",
+      "fda_ndc_code": "49663-001"
+    },
+    {
+      "id": "883",
+      "drug_company": "BioActive Nutritional, Inc.",
+      "drug_name": "Cardiotone",
+      "fda_ndc_code": "43857-0300"
+    },
+    {
+      "id": "884",
+      "drug_company": "Merle Norman Cosmetics, Inc.",
+      "drug_name": "Anti-Aging Complex SPF 30",
+      "fda_ndc_code": "57627-149"
+    },
+    {
+      "id": "885",
+      "drug_company": "Preferred Pharmaceuticals, Inc",
+      "drug_name": "Oxaprozin",
+      "fda_ndc_code": "68788-9884"
+    },
+    {
+      "id": "886",
+      "drug_company": "Walgreen Company",
+      "drug_name": "nighttime cold and flu relief",
+      "fda_ndc_code": "0363-0335"
+    },
+    {
+      "id": "887",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Fluorouracil",
+      "fda_ndc_code": "66758-054"
+    },
+    {
+      "id": "888",
+      "drug_company": "Natural Health Supply",
+      "drug_name": "ITCHY SKIN RASH",
+      "fda_ndc_code": "64117-235"
+    },
+    {
+      "id": "889",
+      "drug_company": "ConvaTec, Inc.",
+      "drug_name": "ALOE VESTA ANTIFUNGAL",
+      "fda_ndc_code": "43553-3251"
+    },
+    {
+      "id": "890",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Bay Leaf",
+      "fda_ndc_code": "49288-0071"
+    },
+    {
+      "id": "891",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Gentamicin Sulfate",
+      "fda_ndc_code": "55154-2392"
+    },
+    {
+      "id": "892",
+      "drug_company": "Topco Associates LLC",
+      "drug_name": "Topcare Antacid Calcium",
+      "fda_ndc_code": "36800-489"
+    },
+    {
+      "id": "893",
+      "drug_company": "Aidarex Pharmaceuticals LLC",
+      "drug_name": "Famotidine",
+      "fda_ndc_code": "33261-562"
+    },
+    {
+      "id": "894",
+      "drug_company": "King Bio Inc.",
+      "drug_name": "Prostate Symptom Relief",
+      "fda_ndc_code": "57955-6011"
+    },
+    {
+      "id": "895",
+      "drug_company": "Mylan Institutional Inc.",
+      "drug_name": "Enalapril Maleate",
+      "fda_ndc_code": "51079-952"
+    },
+    {
+      "id": "896",
+      "drug_company": "Water-Jel Technologies",
+      "drug_name": "Burn Mist",
+      "fda_ndc_code": "59898-201"
+    },
+    {
+      "id": "897",
+      "drug_company": "Natural Health Supply",
+      "drug_name": "Diarrhea Vomiting",
+      "fda_ndc_code": "64117-995"
+    },
+    {
+      "id": "898",
+      "drug_company": "Indiana Botanic Gardens",
+      "drug_name": "Homeopathic Joint Formula",
+      "fda_ndc_code": "10578-011"
+    },
+    {
+      "id": "899",
+      "drug_company": "Akorn, Inc.",
+      "drug_name": "Clindamycin",
+      "fda_ndc_code": "17478-121"
+    },
+    {
+      "id": "900",
+      "drug_company": "Fresenius Medical Care North America",
+      "drug_name": "DELFLEX",
+      "fda_ndc_code": "49230-188"
+    },
+    {
+      "id": "901",
+      "drug_company": "Target Corporation",
+      "drug_name": "Up and Up Cold Flu Relief",
+      "fda_ndc_code": "11673-908"
+    },
+    {
+      "id": "902",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Pussy Willow",
+      "fda_ndc_code": "36987-3105"
+    },
+    {
+      "id": "903",
+      "drug_company": "West-Ward Pharmaceutical Corp",
+      "drug_name": "Phenobarbital",
+      "fda_ndc_code": "0143-1445"
+    },
+    {
+      "id": "904",
+      "drug_company": "Nelco Laboratories, Inc.",
+      "drug_name": "Cattle Epithelium",
+      "fda_ndc_code": "36987-1006"
+    },
+    {
+      "id": "905",
+      "drug_company": "RedPharm Drug Inc.",
+      "drug_name": "Zolpidem Tartrate",
+      "fda_ndc_code": "67296-0803"
+    },
+    {
+      "id": "906",
+      "drug_company": "Sagent Pharmaceuticals",
+      "drug_name": "Atracurium Besylate",
+      "fda_ndc_code": "25021-659"
+    },
+    {
+      "id": "907",
+      "drug_company": "Qualitest Pharmaceuticals",
+      "drug_name": "Venlafaxine",
+      "fda_ndc_code": "0603-6149"
+    },
+    {
+      "id": "908",
+      "drug_company": "Sandoz Inc",
+      "drug_name": "Ondansetron",
+      "fda_ndc_code": "0781-5192"
+    },
+    {
+      "id": "909",
+      "drug_company": "Par Pharmaceutical, Inc.",
+      "drug_name": "Omega-3-Acid Ethyl Esters",
+      "fda_ndc_code": "49884-019"
+    },
+    {
+      "id": "910",
+      "drug_company": "VIATREXX BIO INCORPORATED",
+      "drug_name": "G-12",
+      "fda_ndc_code": "63776-694"
+    },
+    {
+      "id": "911",
+      "drug_company": "Physicians Total Care, Inc.",
+      "drug_name": "NASONEX",
+      "fda_ndc_code": "54868-4174"
+    },
+    {
+      "id": "912",
+      "drug_company": "Antigen Laboratories, Inc.",
+      "drug_name": "Arizona Ash",
+      "fda_ndc_code": "49288-0019"
+    },
+    {
+      "id": "913",
+      "drug_company": "Boots Retail USA Inc",
+      "drug_name": "No7 Protect and Perfect Foundation Sunscreen Broad Spectrum SPF 15 Ebony",
+      "fda_ndc_code": "68472-125"
+    },
+    {
+      "id": "914",
+      "drug_company": "Legacy Pharmaceutical Packaging",
+      "drug_name": "Clopidogrel",
+      "fda_ndc_code": "68645-443"
+    },
+    {
+      "id": "915",
+      "drug_company": "Taro Pharmaceuticals U.S.A., Inc.",
+      "drug_name": "Hydrocortisone Acetate",
+      "fda_ndc_code": "51672-2069"
+    },
+    {
+      "id": "916",
+      "drug_company": "McKesson Contract Packaging",
+      "drug_name": "HYDROCODONE BITARTRATE AND ACETAMINOPHEN",
+      "fda_ndc_code": "76237-181"
+    },
+    {
+      "id": "917",
+      "drug_company": "Par Pharmaceutical Companies, Inc.",
+      "drug_name": "Risperidone",
+      "fda_ndc_code": "49884-403"
+    },
+    {
+      "id": "918",
+      "drug_company": "Rebel Distributors Corp",
+      "drug_name": "BACITRACIN",
+      "fda_ndc_code": "42254-003"
+    },
+    {
+      "id": "919",
+      "drug_company": "Rebel Distributors Corp.",
+      "drug_name": "Atenolol",
+      "fda_ndc_code": "21695-323"
+    },
+    {
+      "id": "920",
+      "drug_company": "Meijer Distribution Inc",
+      "drug_name": "miconazole 1",
+      "fda_ndc_code": "41250-199"
+    },
+    {
+      "id": "921",
+      "drug_company": "McKesson Contract Packaging",
+      "drug_name": "Isosorbide Mononitrate",
+      "fda_ndc_code": "76237-302"
+    },
+    {
+      "id": "922",
+      "drug_company": "CVS Pharmacy",
+      "drug_name": "Childrens Allergy Relief",
+      "fda_ndc_code": "59779-446"
+    },
+    {
+      "id": "923",
+      "drug_company": "Wockhardt USA LLC.",
+      "drug_name": "Donepezil Hydrochloride",
+      "fda_ndc_code": "64679-311"
+    },
+    {
+      "id": "924",
+      "drug_company": "Deseret Biologicals, Inc.",
+      "drug_name": "Healing Support",
+      "fda_ndc_code": "43742-0382"
+    },
+    {
+      "id": "925",
+      "drug_company": "NASH-FINCH COMPANY",
+      "drug_name": "Mucus Relief",
+      "fda_ndc_code": "70253-532"
+    },
+    {
+      "id": "926",
+      "drug_company": "Walgreens Co.",
+      "drug_name": "Hydrogen Peroxide",
+      "fda_ndc_code": "0363-0871"
+    },
+    {
+      "id": "927",
+      "drug_company": "NATURE REPUBLIC CO., LTD.",
+      "drug_name": "GIVEN BY NATURE SHEA BUTTER MASK SHEET",
+      "fda_ndc_code": "51346-116"
+    },
+    {
+      "id": "928",
+      "drug_company": "Kosan Kozmetik Sanayi ve Ticaret A.S.",
+      "drug_name": "flormar PERFECT COVERAGE FOUNDATION SUNSCREEN BROAD SPECTRUM SPF 15 101 Pastelle",
+      "fda_ndc_code": "61722-080"
+    },
+    {
+      "id": "929",
+      "drug_company": "Shionogi Inc.",
+      "drug_name": "Altoprev",
+      "fda_ndc_code": "59630-629"
+    },
+    {
+      "id": "930",
+      "drug_company": "American Sales Company",
+      "drug_name": "care one fiber",
+      "fda_ndc_code": "41520-477"
+    },
+    {
+      "id": "931",
+      "drug_company": "Y Snore",
+      "drug_name": "YSNORE",
+      "fda_ndc_code": "62587-219"
+    },
+    {
+      "id": "932",
+      "drug_company": "ReadyMeds",
+      "drug_name": "Cyclobenzaprine Hydrochloride",
+      "fda_ndc_code": "64205-541"
+    },
+    {
+      "id": "933",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Warfarin Sodium",
+      "fda_ndc_code": "24236-260"
+    },
+    {
+      "id": "934",
+      "drug_company": "Mylan Institutional LLC",
+      "drug_name": "Lidocaine Hydrochloride",
+      "fda_ndc_code": "67457-506"
+    },
+    {
+      "id": "935",
+      "drug_company": "Dispensing Solutions, Inc.",
+      "drug_name": "Nifedipine",
+      "fda_ndc_code": "66336-127"
+    },
+    {
+      "id": "936",
+      "drug_company": "McNeil Consumer Healthcare Div. McNeil-PPC, Inc",
+      "drug_name": "Sudafed PE Pressure plus Pain plus Cough",
+      "fda_ndc_code": "50580-550"
+    },
+    {
+      "id": "937",
+      "drug_company": "Aidarex Pharmaceuticals LLC",
+      "drug_name": "Dexamethasone",
+      "fda_ndc_code": "33261-625"
+    },
+    {
+      "id": "938",
+      "drug_company": "Walgreen Company",
+      "drug_name": "Walgreens Chap Aid Cherry Lip Balm",
+      "fda_ndc_code": "0363-0926"
+    },
+    {
+      "id": "939",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "Naproxen",
+      "fda_ndc_code": "35356-682"
+    },
+    {
+      "id": "940",
+      "drug_company": "North Safety Products",
+      "drug_name": "Buffered Eye-Lert",
+      "fda_ndc_code": "0498-0160"
+    },
+    {
+      "id": "941",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Hydroxychloroquine Sulfate",
+      "fda_ndc_code": "0378-0373"
+    },
+    {
+      "id": "942",
+      "drug_company": "Total Suncare LLC",
+      "drug_name": "Total Suncare Sunscreen SPF 15",
+      "fda_ndc_code": "49893-100"
+    },
+    {
+      "id": "943",
+      "drug_company": "Mylan Pharmaceuticals Inc.",
+      "drug_name": "Telmisartan and Amlodipine",
+      "fda_ndc_code": "0378-1078"
+    },
+    {
+      "id": "944",
+      "drug_company": "Hospira, Inc.",
+      "drug_name": "Nitroglycerin in Dextrose",
+      "fda_ndc_code": "0409-1483"
+    },
+    {
+      "id": "945",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Meloxicam",
+      "fda_ndc_code": "63629-3248"
+    },
+    {
+      "id": "946",
+      "drug_company": "NATURE REPUBLIC CO., LTD.",
+      "drug_name": "BY FLOWER BB",
+      "fda_ndc_code": "51346-248"
+    },
+    {
+      "id": "947",
+      "drug_company": "Tween Brands Inc",
+      "drug_name": "Justice Strawberry Scent ANTI BAC HAND SANITIZER",
+      "fda_ndc_code": "60637-010"
+    },
+    {
+      "id": "948",
+      "drug_company": "A-S Medication Solutions LLC",
+      "drug_name": "Fleet",
+      "fda_ndc_code": "54569-0826"
+    },
+    {
+      "id": "949",
+      "drug_company": "GlaxoSmithKline LLC",
+      "drug_name": "LOVAZA",
+      "fda_ndc_code": "0173-0783"
+    },
+    {
+      "id": "950",
+      "drug_company": "Forest Laboratories, Inc.",
+      "drug_name": "Namenda",
+      "fda_ndc_code": "0456-3414"
+    },
+    {
+      "id": "951",
+      "drug_company": "L. Perrigo Company",
+      "drug_name": "Good Sense Childrens All Day Allergy",
+      "fda_ndc_code": "0113-0189"
+    },
+    {
+      "id": "952",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Loratadine",
+      "fda_ndc_code": "0615-5586"
+    },
+    {
+      "id": "953",
+      "drug_company": "ECR Pharmaceuticals",
+      "drug_name": "Lodrane D",
+      "fda_ndc_code": "0095-0860"
+    },
+    {
+      "id": "954",
+      "drug_company": "Ascend Laboratories, LLC",
+      "drug_name": "Lamotrigine",
+      "fda_ndc_code": "67877-166"
+    },
+    {
+      "id": "955",
+      "drug_company": "Aphena Pharma Solutions - Tennessee, LLC",
+      "drug_name": "Montelukast Sodium",
+      "fda_ndc_code": "43353-879"
+    },
+    {
+      "id": "956",
+      "drug_company": "Target Corporation",
+      "drug_name": "Gas Relief",
+      "fda_ndc_code": "11673-550"
+    },
+    {
+      "id": "957",
+      "drug_company": "HOE HIN PAK FAH YEOW MANUFACTORY LTD",
+      "drug_name": "WHITE FLOWER ANALGESIC BALM FLORAL SCENTED",
+      "fda_ndc_code": "48256-0011"
+    },
+    {
+      "id": "958",
+      "drug_company": "McNeil Consumer Healthcare Div. McNeil-PPC, Inc",
+      "drug_name": "Childrens Benadryl ALLERGY",
+      "fda_ndc_code": "50580-534"
+    },
+    {
+      "id": "959",
+      "drug_company": "Dr.Reddy's Laboratories Limited",
+      "drug_name": "Fexofenadine HCl and Pseudoephedrine HCl",
+      "fda_ndc_code": "55111-572"
+    },
+    {
+      "id": "960",
+      "drug_company": "SKINFOOD CO., LTD.",
+      "drug_name": "ALOE SUN ESSENCE",
+      "fda_ndc_code": "76214-030"
+    },
+    {
+      "id": "961",
+      "drug_company": "Reckitt Benckiser LLC",
+      "drug_name": "Mucinex",
+      "fda_ndc_code": "63824-926"
+    },
+    {
+      "id": "962",
+      "drug_company": "Medline Industries, Inc.",
+      "drug_name": "Antiseptic",
+      "fda_ndc_code": "53329-929"
+    },
+    {
+      "id": "963",
+      "drug_company": "VVF Illinois Services",
+      "drug_name": "Soft and Dri Dri Gel",
+      "fda_ndc_code": "51815-217"
+    },
+    {
+      "id": "964",
+      "drug_company": "PharmaDerm, A division of Nycomed US Inc.",
+      "drug_name": "ClindaMax Lotion",
+      "fda_ndc_code": "0462-0391"
+    },
+    {
+      "id": "965",
+      "drug_company": "Proficient Rx LP",
+      "drug_name": "Guaifenesin and Codeine Phosphate",
+      "fda_ndc_code": "63187-117"
+    },
+    {
+      "id": "966",
+      "drug_company": "Vertra, Inc",
+      "drug_name": "Vertra SPF 35 Foundation Sunscreen Face Natural Beige",
+      "fda_ndc_code": "43458-1002"
+    },
+    {
+      "id": "967",
+      "drug_company": "DZA Brands LLC",
+      "drug_name": "Healthy Accents Cold",
+      "fda_ndc_code": "55316-402"
+    },
+    {
+      "id": "968",
+      "drug_company": "Sunrider Manufacturing L.P.",
+      "drug_name": "Oi Lin Natural Sunscreen SPF 30",
+      "fda_ndc_code": "62191-004"
+    },
+    {
+      "id": "969",
+      "drug_company": "Lifetech Resources, LLC",
+      "drug_name": "FlexGen",
+      "fda_ndc_code": "65643-010"
+    },
+    {
+      "id": "970",
+      "drug_company": "Amerisource Bergen",
+      "drug_name": "good neighbor pharmacy complete",
+      "fda_ndc_code": "24385-202"
+    },
+    {
+      "id": "971",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Hydrocodone Bitartrate and Acetaminophen",
+      "fda_ndc_code": "52125-155"
+    },
+    {
+      "id": "972",
+      "drug_company": "Teva Pharmaceuticals USA Inc",
+      "drug_name": "Methylphenidate Hydrochloride",
+      "fda_ndc_code": "0093-5292"
+    },
+    {
+      "id": "973",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Ethambutol Hydrochloride",
+      "fda_ndc_code": "49349-446"
+    },
+    {
+      "id": "974",
+      "drug_company": "Lake Erie Medical & Surgical Supply DBA Quality Care Products LLC",
+      "drug_name": "Premarin",
+      "fda_ndc_code": "35356-249"
+    },
+    {
+      "id": "975",
+      "drug_company": "Bryant Ranch Prepack",
+      "drug_name": "Tramadol Hydrochloride",
+      "fda_ndc_code": "63629-4705"
+    },
+    {
+      "id": "976",
+      "drug_company": "Genuine Virgin Aloe Corporation",
+      "drug_name": "DIABETIC ULCER DEFENSE",
+      "fda_ndc_code": "10738-304"
+    },
+    {
+      "id": "977",
+      "drug_company": "Publix Super Markets Inc",
+      "drug_name": "aspirin",
+      "fda_ndc_code": "56062-416"
+    },
+    {
+      "id": "978",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "HALOPERIDOL",
+      "fda_ndc_code": "24236-168"
+    },
+    {
+      "id": "979",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "Sertraline",
+      "fda_ndc_code": "58118-0352"
+    },
+    {
+      "id": "980",
+      "drug_company": "Unit Dose Services",
+      "drug_name": "Warfarin Sodium",
+      "fda_ndc_code": "50436-9946"
+    },
+    {
+      "id": "981",
+      "drug_company": "Cintas First Aid & Safety",
+      "drug_name": "Hydrogen Peroxide",
+      "fda_ndc_code": "68421-5400"
+    },
+    {
+      "id": "982",
+      "drug_company": "ALK-Abello, Inc.",
+      "drug_name": "CASEIN",
+      "fda_ndc_code": "0268-6118"
+    },
+    {
+      "id": "983",
+      "drug_company": "Uriel Pharmacy Inc.",
+      "drug_name": "Willow Fern",
+      "fda_ndc_code": "48951-9160"
+    },
+    {
+      "id": "984",
+      "drug_company": "Roberts Oxygen Company, Inc.",
+      "drug_name": "Carbon Dioxide-Oxygen Mixture",
+      "fda_ndc_code": "46123-022"
+    },
+    {
+      "id": "985",
+      "drug_company": "Chain Drug Consortium, LLC",
+      "drug_name": "Childrens Chest Congestion Relief",
+      "fda_ndc_code": "68016-157"
+    },
+    {
+      "id": "986",
+      "drug_company": "Zinka",
+      "drug_name": "Zinka SPF 50 Facestick",
+      "fda_ndc_code": "52993-150"
+    },
+    {
+      "id": "987",
+      "drug_company": "Universal Cosmetic Co., Ltd",
+      "drug_name": "Laser Block 100",
+      "fda_ndc_code": "52554-3001"
+    },
+    {
+      "id": "988",
+      "drug_company": "Clinical Solutions Wholesale",
+      "drug_name": "Levetiracetam",
+      "fda_ndc_code": "58118-0113"
+    },
+    {
+      "id": "989",
+      "drug_company": "NCS HealthCare of KY, Inc dba Vangard Labs",
+      "drug_name": "Amlodipine Besylate",
+      "fda_ndc_code": "0615-6577"
+    },
+    {
+      "id": "990",
+      "drug_company": "REMEDYREPACK INC.",
+      "drug_name": "Lovastatin",
+      "fda_ndc_code": "52125-405"
+    },
+    {
+      "id": "991",
+      "drug_company": "Sunburst Chemicals, Inc.",
+      "drug_name": "SunDrops 73",
+      "fda_ndc_code": "63621-355"
+    },
+    {
+      "id": "992",
+      "drug_company": "McKesson",
+      "drug_name": "Sunmark ibuprofen",
+      "fda_ndc_code": "49348-876"
+    },
+    {
+      "id": "993",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Hydrocortisone",
+      "fda_ndc_code": "43063-386"
+    },
+    {
+      "id": "994",
+      "drug_company": "PD-Rx Pharmaceuticals, Inc.",
+      "drug_name": "Clindamycin Hydrochloride",
+      "fda_ndc_code": "43063-056"
+    },
+    {
+      "id": "995",
+      "drug_company": "Merck Sharp & Dohme Corp.",
+      "drug_name": "TEMODAR",
+      "fda_ndc_code": "0085-1519"
+    },
+    {
+      "id": "996",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Glycopyrrolate",
+      "fda_ndc_code": "55154-2869"
+    },
+    {
+      "id": "997",
+      "drug_company": "Janssen Pharmaceuticals, Inc.",
+      "drug_name": "Xarelto",
+      "fda_ndc_code": "50458-579"
+    },
+    {
+      "id": "998",
+      "drug_company": "Cardinal Health",
+      "drug_name": "Doxazosin",
+      "fda_ndc_code": "55154-5469"
+    },
+    {
+      "id": "999",
+      "drug_company": "Paramesh Banerji Life Sciences LLC",
+      "drug_name": "Jakritin 40 (Number 30)",
+      "fda_ndc_code": "69152-0030"
+    },
+    {
+      "id": "1000",
+      "drug_company": "Fresenius Kabi USA, LLC",
+      "drug_name": "Zoledronic Acid",
+      "fda_ndc_code": "63323-961"
+    },
+    {
+      "id": "30000000000",
+      "drug_company": "ali",
+      "drug_name": "ali2025",
+      "fda_ndc_code": "123"
+    },
+    {
+      "id": "300000000001",
+      "drug_company": "ali",
+      "drug_name": "ali2025",
+      "fda_ndc_code": "123456789"
+    },
+    {
+      "id": "2221",
+      "drug_company": "torontoDrug",
+      "drug_name": "Antibacterial Hand Towelettes",
+      "fda_ndc_code": "1001"
+    },
+    {
+      "id": "19971997",
+      "drug_company": "HamiltonDrug",
+      "drug_name": "drugs",
+      "fda_ndc_code": "1222222"
+    },
+    {
+      "id": "2024",
+      "drug_company": "HamiltonDrugCanada",
+      "drug_name": "SPOT REMOVER ACNE TREATMENT PADS",
+      "fda_ndc_code": "1002"
+    }
+  ]
+}
